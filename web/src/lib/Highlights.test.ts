@@ -37,4 +37,25 @@ describe("Highlights", () => {
       }),
     ).toHaveAttribute("href", `#/${first.album}/${first.page}`);
   });
+
+  it("shows only the first `limit` stamps", () => {
+    render(Highlights, { albums: albumList, limit: 3 });
+    expect(screen.getAllByRole("listitem")).toHaveLength(3);
+  });
+
+  it("gives every album its ten most valuable stamps", () => {
+    for (const album of albumList)
+      expect(
+        highlights.filter((s) => s.album === album.slug),
+        album.slug,
+      ).toHaveLength(10);
+  });
+
+  it("lists only the stamps of the given album", () => {
+    const album = albumList.find((a) => a.slug === highlights[0].album)!;
+    render(Highlights, { albums: [album] });
+    expect(screen.getAllByRole("listitem")).toHaveLength(
+      highlights.filter((s) => s.album === album.slug).length,
+    );
+  });
 });

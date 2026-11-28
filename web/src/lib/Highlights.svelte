@@ -4,11 +4,12 @@
   import highlights from "./highlights.json";
   import { routeHash } from "./route";
 
-  let { albums }: { albums: Album[] } = $props();
+  // `limit` keeps the shelf at the overall top - highlights.json is sorted by value
+  let { albums, limit }: { albums: Album[]; limit?: number } = $props();
 
   // Crop size from the stamp's box on its page - no layout jump while the image loads
   const items = $derived(
-    highlights.flatMap((stamp, i) => {
+    highlights.slice(0, limit).flatMap((stamp, i) => {
       const album = albums.find((a) => a.slug === stamp.album);
       const page = album?.pages[stamp.page - 1];
       if (!album || !page) return [];

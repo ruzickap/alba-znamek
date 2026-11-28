@@ -29,7 +29,7 @@
     {/each}
   </ul>
 
-  <Highlights {albums} />
+  <Highlights {albums} limit={20} />
 </main>
 
 <style>
