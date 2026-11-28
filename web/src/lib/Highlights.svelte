@@ -4,7 +4,7 @@
   import highlights from "./highlights.json";
   import { routeHash } from "./route";
 
-  // `limit` keeps the shelf at the overall top - highlights.json is sorted by value
+  // `limit` keeps the shelf at the overall top - the first entries of highlights.json
   let { albums, limit }: { albums: Album[]; limit?: number } = $props();
 
   // Crop size from the stamp's box on its page - no layout jump while the image loads

@@ -178,6 +178,19 @@
     "price": "nepoužitá orientačně 201–999 Kč (cenová hladina Znamky.cz), u pravého kusu"
   },
   {
+    "album": "cerne-album-setrizene",
+    "page": 36,
+    "file": "20261121-110143.avif",
+    "name": "Centrální telegraf v Moskvě, 1 rubl tmavě modrá",
+    "country": "SSSR",
+    "year": "1930–1932",
+    "catalog": "Mi. 392",
+    "box": [0.03, 0.05, 0.2, 0.135],
+    "value": "kolem 200–1 200 Kč",
+    "why": "Nejvyšší hodnota sovětské výplatní série; katalog uvádí kolem 55 USD, běžné typy zoubkování se prodávají levněji a tento kus má rukopisné znehodnocení.",
+    "price": "StampWorld uvádí razítkovanou kolem 55 USD za kus (katalogová cena, skutečné prodejní ceny běžných typů bývají výrazně nižší; záleží na zoubkování a průsvitce)"
+  },
+  {
     "album": "cervene-album-postovnich-znamek-setrizene",
     "page": 45,
     "file": "20261121-101601.avif",
@@ -228,6 +241,18 @@
     "price": "razítkovaná kolem 16 USD (StampWorld), přibližně"
   },
   {
+    "album": "fialove-album",
+    "page": 77,
+    "file": "20261121-123457.avif",
+    "name": "Stříbrné jubileum Viktora Emanuela III., 1,25 liry modrá",
+    "country": "Itálie",
+    "year": "1926",
+    "box": [0.287, 0.344, 0.461, 0.528],
+    "value": "kolem 20–600 Kč",
+    "why": "Se vzácnějším zoubkováním 11 katalogově kolem 27 USD, se zoubkováním 13½ výrazně levnější.",
+    "price": "razítkovaná se zoubkováním 11 kolem 27 USD (StampWorld), se zoubkováním 13½ výrazně levnější"
+  },
+  {
     "album": "sede-album-postovnich-znamek-pro-zacatecniky-setrizene",
     "page": 16,
     "file": "20261121-114503.avif",
@@ -251,31 +276,6 @@
     "value": "kolem 150–400 Kč",
     "why": "Americká služební známka ministerstva financí s portrétem komodora Perryho.",
     "price": "razítkovaná kolem 6–18 USD (katalog Scott 15–17,50 USD)"
-  },
-  {
-    "album": "cerne-album-setrizene",
-    "page": 36,
-    "file": "20261121-110143.avif",
-    "name": "Centrální telegraf v Moskvě, 1 rubl tmavě modrá",
-    "country": "SSSR",
-    "year": "1930–1932",
-    "catalog": "Mi. 392",
-    "box": [0.03, 0.05, 0.2, 0.135],
-    "value": "kolem 200–1 200 Kč",
-    "why": "Nejvyšší hodnota sovětské výplatní série; katalog uvádí kolem 55 USD, běžné typy zoubkování se prodávají levněji a tento kus má rukopisné znehodnocení.",
-    "price": "StampWorld uvádí razítkovanou kolem 55 USD za kus (katalogová cena, skutečné prodejní ceny běžných typů bývají výrazně nižší; záleží na zoubkování a průsvitce)"
-  },
-  {
-    "album": "fialove-album",
-    "page": 77,
-    "file": "20261121-123457.avif",
-    "name": "Stříbrné jubileum Viktora Emanuela III., 1,25 liry modrá",
-    "country": "Itálie",
-    "year": "1926",
-    "box": [0.287, 0.344, 0.461, 0.528],
-    "value": "kolem 20–600 Kč",
-    "why": "Se vzácnějším zoubkováním 11 katalogově kolem 27 USD, se zoubkováním 13½ výrazně levnější.",
-    "price": "razítkovaná se zoubkováním 11 kolem 27 USD (StampWorld), se zoubkováním 13½ výrazně levnější"
   },
   {
     "album": "fialove-album",
@@ -851,45 +851,6 @@
     "price": "razítkovaná kolem 1,65 USD (StampWorld)"
   },
   {
-    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
-    "page": 13,
-    "file": "20261121-104445.avif",
-    "name": "Novinové provizorium 5 na 2 h zelená (Sokol v letu)",
-    "country": "Československo",
-    "year": "1925",
-    "catalog": "Pofis NV9",
-    "box": [0.03, 0.49, 0.173, 0.585],
-    "value": "do 50 Kč",
-    "why": "Muchova novinová známka s modrým přetiskem nové hodnoty.",
-    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
-  },
-  {
-    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
-    "page": 13,
-    "file": "20261121-104445.avif",
-    "name": "Novinové provizorium NOVINY 5 na 2 h fialová (spěšná)",
-    "country": "Československo",
-    "year": "1926",
-    "catalog": "Pofis NV11",
-    "box": [0.075, 0.606, 0.243, 0.689],
-    "value": "do 50 Kč",
-    "why": "Muchova spěšná známka s přetiskem NOVINY.",
-    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
-  },
-  {
-    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
-    "page": 15,
-    "file": "20261121-104511.avif",
-    "name": "Karlštejn, 20 h oranžová, svitková",
-    "country": "Československo",
-    "year": "1927",
-    "catalog": "Pofis 216A",
-    "box": [0.291, 0.365, 0.399, 0.456],
-    "value": "do 50 Kč",
-    "why": "Hodnota 20 h vyšla jen jako svitková známka pro automaty.",
-    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
-  },
-  {
     "album": "cerne-uzke-album",
     "page": 24,
     "file": "20261121-113705.avif",
@@ -1212,6 +1173,45 @@
     "value": "kolem 1–3 Kč",
     "why": "Jedna z vyšších hodnot protektorátní řady 1942.",
     "price": "razítkovaná kolem 0,50 Kč, nepoužitá kolem 3 Kč (katalog Infofila)"
+  },
+  {
+    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
+    "page": 13,
+    "file": "20261121-104445.avif",
+    "name": "Novinové provizorium 5 na 2 h zelená (Sokol v letu)",
+    "country": "Československo",
+    "year": "1925",
+    "catalog": "Pofis NV9",
+    "box": [0.03, 0.49, 0.173, 0.585],
+    "value": "v řádu korun (katalog do 50 Kč)",
+    "why": "Muchova novinová známka s modrým přetiskem nové hodnoty.",
+    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
+  },
+  {
+    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
+    "page": 13,
+    "file": "20261121-104445.avif",
+    "name": "Novinové provizorium NOVINY 5 na 2 h fialová (spěšná)",
+    "country": "Československo",
+    "year": "1926",
+    "catalog": "Pofis NV11",
+    "box": [0.075, 0.606, 0.243, 0.689],
+    "value": "v řádu korun (katalog do 50 Kč)",
+    "why": "Muchova spěšná známka s přetiskem NOVINY.",
+    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
+  },
+  {
+    "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
+    "page": 15,
+    "file": "20261121-104511.avif",
+    "name": "Karlštejn, 20 h oranžová, svitková",
+    "country": "Československo",
+    "year": "1927",
+    "catalog": "Pofis 216A",
+    "box": [0.291, 0.365, 0.399, 0.456],
+    "value": "v řádu korun (katalog do 50 Kč)",
+    "why": "Hodnota 20 h vyšla jen jako svitková známka pro automaty.",
+    "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun"
   },
   {
     "album": "zelene-stachovo-album-znamek-republiky-ceskoslovenske",
