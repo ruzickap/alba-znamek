@@ -8,6 +8,7 @@
     type AlbumSummaryText,
   } from "./albums";
   import AlbumSummary from "./AlbumSummary.svelte";
+  import Highlights from "./Highlights.svelte";
   import { routeHash } from "./route";
   import summaries from "./summaries.json";
 
@@ -48,6 +49,8 @@
   </ol>
 
   <AlbumSummary {facts} {summary} />
+
+  <Highlights albums={[album]} />
 </main>
 
 <style>
