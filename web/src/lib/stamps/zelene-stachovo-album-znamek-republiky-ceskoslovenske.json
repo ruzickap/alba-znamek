@@ -424,7 +424,7 @@
         "catalog": "Pofis 3",
         "box": [0.618, 0.131, 0.788, 0.237],
         "description": "I. kresba (typ a) s malým bílým nápisem po stranách, zoubkovaná varianta (u Pofis 3 řádkové zoubkování D nebo E). Denní razítko s datem 17. VII. 19…, zoubky jsou zhnědlé.",
-        "price": "razítkovaná zoubkovaná v řádu korun až desítek Kč podle typu zoubkování",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, ŘZ 11½ – 3D), ŘZ 11½:10¾ (3E) 0,55 USD; nezoubkovaná 0,50 Kč (katalog Pofis podle Infofila); tento kus se zhnědlými zoubky méně",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 3",
@@ -433,6 +433,14 @@
           {
             "title": "Sbírám.cz, Hradčany zoubkované",
             "url": "https://www.sbiram.cz/1-200h--zakladni-serie-zoubkovanych-znamek--nejlevnejsi-varianty--ilustracni-foto/"
+          },
+          {
+            "title": "StampWorld, Československo 1918–1919 – Hradčany, zoubkované",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0005A/"
+          },
+          {
+            "title": "Infofila, ceník – Hradčany 5 h světle zelená (Pofis 3)",
+            "url": "https://www.infofila.cz/hradcany-5-h-svetle-zelena-s-3-d-1-id-385-cenik-znamek"
           }
         ]
       },
@@ -443,7 +451,7 @@
         "catalog": "Pofis 5",
         "box": [0.258, 0.234, 0.426, 0.335],
         "description": "I. kresba (typ a), úředně zoubkovaná jen řádkovým zoubkováním 11½ (5D); jiné rozměry by byly soukromé zoubkování. Razítko jen v levém dolním rohu.",
-        "price": "razítkovaná v řádu korun až desítek Kč podle typu zoubkování",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, ŘZ 11½); nezoubkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 5",
@@ -452,6 +460,14 @@
           {
             "title": "Infofila, Hradčany – soukromé zoubkování",
             "url": "https://infofila.cz/hradcany-soukrome-zoubkovani-r-2-c-2208"
+          },
+          {
+            "title": "StampWorld, Československo 1918–1919 – Hradčany, zoubkované",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0005A/"
+          },
+          {
+            "title": "Infofila, ceník – Hradčany 10 h červená (Pofis 5)",
+            "url": "https://www.infofila.cz/hradcany-10-h-cervena-s-3-d-1-id-387-cenik-znamek"
           }
         ]
       },
@@ -462,7 +478,7 @@
         "catalog": "Pofis 10",
         "box": [0.253, 0.34, 0.423, 0.443],
         "description": "I. kresba (typ a), pravděpodobně hřebenové zoubkování 13¾ : 13½ (10A), existuje i řádkové 11½ (10D). Na stránce jsou dva kusy, druhý vlepený dole vedle políčka pro zoubkování 13¾ : 10¾.",
-        "price": "razítkovaná v řádu korun až desítek Kč podle typu zoubkování",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, HZ 13¾:13½ i ŘZ 11½); sadu 8 razítkovaných HZ 13¾:13½ včetně 10A prodává Sbírám.cz za 49 Kč; nezoubkovaná 1 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 10",
@@ -471,6 +487,18 @@
           {
             "title": "Sbírám.cz, Hradčany zoubkované",
             "url": "https://www.sbiram.cz/1-200h--zakladni-serie-zoubkovanych-znamek--nejlevnejsi-varianty--ilustracni-foto/"
+          },
+          {
+            "title": "StampWorld, Československo 1918–1919 – Hradčany, zoubkované",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0005A/"
+          },
+          {
+            "title": "Sbírám.cz, Hradčany – nabídka (5–200 h HZ 13¾:13½, 8 hodnot razítkovaných za 49 Kč)",
+            "url": "https://www.sbiram.cz/hradcany/"
+          },
+          {
+            "title": "Infofila, ceník – Hradčany 25 h modrá (Pofis 10)",
+            "url": "https://www.infofila.cz/hradcany-25-h-modra-s-3-d-1-id-391-cenik-znamek"
           }
         ]
       },
@@ -481,7 +509,7 @@
         "catalog": "Pofis 170",
         "box": [0.792, 0.348, 0.966, 0.455],
         "description": "Dobročinná známka ve prospěch Československého červeného kříže vydaná 15. 12. 1920: Hradčany 40 h ve změněné barvě s červeným přítiskem kříže a příplatku 20 haléřů (návrh A. Mudruňka). Platila jen do 14. 1. 1921, proto jsou razítkované kusy méně časté; tento kus má výrazné denní razítko.",
-        "price": "razítkovaná v řádu desítek Kč (sousední hodnota 60 + 20 h razítkovaná u obchodníka 46 Kč)",
+        "price": "razítkovaná kolem 5 Kč, nepoužitá s nálepkou 5 Kč (katalog Pofis podle Infofila); StampWorld razítkovaná 0,82 USD",
         "sources": [
           {
             "title": "Burda Auction, Červený kříž 1920",
@@ -494,6 +522,14 @@
           {
             "title": "Infofila, Príplatkové známky v prospech Červeného kríža",
             "url": "https://www.infofila.cz/priplatkove-vyplatne-znamky-v-prospech-cerveneho-k-r-2-c-5911"
+          },
+          {
+            "title": "Infofila, ceník známek – Červený kříž 40 + 20 h žlutá (Pofis 170)",
+            "url": "https://www.infofila.cz/priplatkove-ve-prospech-cerveneho-krize-40-20-h-zl-s-3-d-1-id-515-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1920 – Červený kříž",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0198/"
           }
         ]
       },
@@ -542,7 +578,7 @@
         "catalog": "Pofis 22A",
         "box": [0.6, 0.565, 0.778, 0.677],
         "description": "II. kresba (typ b), hřebenové zoubkování 13¾ : 13½ – jediné úřední zoubkování této hodnoty. Na stránce jsou tři kusy; první s razítkem …MANOV…, další dva vlepené vpravo dole mimo políčka.",
-        "price": "razítkovaná v řádu korun až desítek Kč",
+        "price": "razítkovaná kolem 0,27 USD, nepoužitá 6,57 USD (StampWorld, HZ 13¾ : 13½); sada 8 hodnot 4A–22A razítkovaná 49 Kč (Sbírám.cz)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 22",
@@ -551,6 +587,14 @@
           {
             "title": "Sbírám.cz, Hradčany zoubkované",
             "url": "https://www.sbiram.cz/1-200h--zakladni-serie-zoubkovanych-znamek--nejlevnejsi-varianty--ilustracni-foto/"
+          },
+          {
+            "title": "StampWorld, Československo 1918–1919 – Hradčany zoubkované (I.–II. kresba)",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0005A/"
+          },
+          {
+            "title": "Sbírám.cz – Hradčany 5–200 h, HZ 13¾ : 13½, 8 hodnot razítkované",
+            "url": "https://www.sbiram.cz/5-200h-hradcany--hz-13-3-4-13-1-2--8-hodnot--nr-4a-6a-7a-8a-9a-10a-11a-22a--razitkovane--ilu/"
           }
         ]
       }
@@ -566,7 +610,7 @@
         "catalog": "Pofis 4",
         "box": [0.068, 0.077, 0.214, 0.161],
         "description": "V. kresba (typ e) podle Alfonse Muchy. Na stránce je pět kusů – čtyři v oddílu hřebenového zoubkování 13¾ : 13½ a jeden v oddílu 11½ : 11¾ s rámečkovým (rušicím) razítkem.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč podle typu zoubkování",
+        "price": "razítkovaná kolem 0,27 USD (HZ 13¾ : 13½, Pof. 4A), HZ 11¾ (4B) 0,55 USD; vzácné ŘZ 11½ (4D) 6,57 USD (StampWorld)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 4",
@@ -575,6 +619,18 @@
           {
             "title": "Sbírám.cz, Hradčany zoubkované",
             "url": "https://www.sbiram.cz/1-200h--zakladni-serie-zoubkovanych-znamek--nejlevnejsi-varianty--ilustracni-foto/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 13½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028D/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028B/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028A/"
           }
         ]
       },
@@ -585,7 +641,7 @@
         "catalog": "Pofis 6",
         "box": [0.75, 0.059, 0.904, 0.146],
         "description": "V. kresba (typ e), vydaná 3. 1. 1920. Na stránce jsou čtyři kusy; první s razítkem …OM… vlepený nad rámem stránky, jeden v oddílu 11½ : 11¾.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč",
+        "price": "razítkovaná kolem 1 Kč (běžné ŘZ 13¾, katalog Pofis podle Infofila); HZ 13¾ : 13½ 0,82 USD, HZ 11¾ 1,09 USD (StampWorld)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 6",
@@ -594,6 +650,18 @@
           {
             "title": "Infofila, Hradčany 10 h zelená",
             "url": "https://infofila.cz/hradcany-10-h-zelena-s-3-d-1-id-388-cenik-znamek"
+          },
+          {
+            "title": "Infofila, ceník známek – Hradčany 10 h zelená (Pofis 6)",
+            "url": "https://www.infofila.cz/hradcany-10-h-zelena-s-3-d-1-id-388-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 13½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028D/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028B/"
           }
         ]
       },
@@ -604,7 +672,7 @@
         "catalog": "Pofis 8",
         "box": [0.852, 0.176, 0.995, 0.257],
         "description": "I. kresba (typ a) s malým bílým nápisem ČESKO SLOVENSKÁ po stranách, světle modrozelený odstín. Na stránce jsou dva kusy, oba s kruhovým razítkem; první je částečně přelepený přes zelenou 10 h.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč",
+        "price": "razítkovaná kolem 0,27 USD (běžné HZ 13¾ : 13½ i ŘZ 11½), vzácnější ŘZ 13¾ (Pof. 8C) 1,64 USD (StampWorld)",
         "sources": [
           {
             "title": "Infofila, Hradčany 20 h modrozelená",
@@ -613,6 +681,10 @@
           {
             "title": "Burda Auction, Hradčany zoubkované",
             "url": "https://www.burda-auction.com/en/public-auction-72/show/1923/philately-czechoslovakia-1918_1939-hradcany-issue-_-perforated/"
+          },
+          {
+            "title": "StampWorld, Československo 1918–1919 – Hradčany zoubkované (I.–II. kresba)",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0005A/"
           }
         ]
       },
@@ -623,7 +695,7 @@
         "catalog": "Pofis 7",
         "box": [0.228, 0.24, 0.383, 0.334],
         "description": "V. kresba (typ e). Na stránce jsou čtyři kusy v odstínech od tmavě červené po oranžovočervenou: první s razítkem SLAVKOV NA MORAVĚ z 2. XI. 1920, jeden (pravděpodobně také 15 h) v oddílu řádkového zoubkování 13¾ : 11½ s razítkem (F)RÝDEK a jeden v oddílu 11½ : 11¾.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč (sada 5–25 h se zoubkováním 13¾ : 11½ razítkovaná 35 Kč)",
+        "price": "razítkovaná kolem 0,27 USD (HZ 13¾ : 13½, HZ 11¾, ŘZ 13¾), ŘZ 13¾ : 11½ a ŘZ 11½ 0,55 USD; vzácná ŘZ 11½ : 10¾ 5,47 USD, ŘZ 11½ : 13¾ 21,89 USD a ŘZ 13¾ : 10¾ 24,08 USD (StampWorld)",
         "sources": [
           {
             "title": "Sbírám.cz, Hradčany zoubkované",
@@ -632,6 +704,26 @@
           {
             "title": "Peters page, Hradčany Pofis 7",
             "url": "https://infofila.cz/phstamps/hradcany_pof7.htm"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 13½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028D/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 11½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028F/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11½ × 10¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028E/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11½ × 13¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028H/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 10¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028G/"
           }
         ]
       },
@@ -642,7 +734,7 @@
         "catalog": "Pofis 9",
         "box": [0.052, 0.341, 0.207, 0.433],
         "description": "V. kresba (typ e), vydaná 3. 1. 1920 jen zoubkovaná (hřebenové 13¾ : 13½ nebo řádkové 13¾). Kus má zažloutlé zoubky a razítko vlevo.",
-        "price": "razítkovaná zoubkovaná v řádu desítek Kč (10 kusů různých typů 398 Kč)",
+        "price": "razítkovaná kolem 1 Kč (katalog Pofis podle Infofila); ŘZ 13¾ 0,27 USD, HZ 13¾ : 13½ 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 9",
@@ -651,6 +743,18 @@
           {
             "title": "Sbírám.cz, 20 h červená zoubkované",
             "url": "https://www.sbiram.cz/20h-cervena--zoubkovane--10-ks-vse-prickove-nebo-spiralove-typy--ruzne-perf-desky-a-pole--nr-9a-9c--razitkovane/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hradčany 20 h červená (Pofis 9)",
+            "url": "https://www.infofila.cz/hradcany-20-h-cervena-s-3-d-1-id-550-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028C/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 13½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028D/"
           }
         ]
       },
@@ -661,7 +765,7 @@
         "catalog": "Pofis 11",
         "box": [0.41, 0.341, 0.565, 0.433],
         "description": "V. kresba (typ e). Na stránce jsou dva kusy, druhý v oddílu hřebenového zoubkování 11½ : 11¾ s razítkem …VICE.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč podle typu zoubkování",
+        "price": "razítkovaná kolem 0,27 USD (HZ 11¾ i HZ 13¾ : 13½), ŘZ 13¾ : 11½ 0,55 USD; vzácnější ŘZ 11½ (Pof. 11D) 3,28 USD (StampWorld), u obchodníka 149 Kč (Sbírám.cz), ŘZ 13¾ : 10¾ 38,31 USD",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 11",
@@ -670,6 +774,30 @@
           {
             "title": "Burda Auction, Hradčany zoubkované",
             "url": "https://www.burda-auction.com/en/public-auction-72/show/1923/philately-czechoslovakia-1918_1939-hradcany-issue-_-perforated/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028B/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 13½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028D/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 11½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028F/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 11½",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028A/"
+          },
+          {
+            "title": "StampWorld, Československo 1919–1920 – Hradčany V. kresba, zoubkování 13¾ × 10¾",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0028G/"
+          },
+          {
+            "title": "Sbírám.cz – 25 h fialová, ŘZ 11½, Nr. 11D, razítkovaná",
+            "url": "https://www.sbiram.cz/25h-fialova--rz-11-1-2--nr-11d--razitkovane-6/"
           }
         ]
       },
@@ -680,7 +808,7 @@
         "catalog": "Pofis 17",
         "box": [0.222, 0.441, 0.383, 0.541],
         "description": "IV. kresba (typ d), úředně zoubkovaná hřebenově 13¾ : 13½ (17A) nebo 11½ (17B). Na stránce jsou dva kusy, oba s částí kruhového razítka.",
-        "price": "razítkovaná zoubkovaná v řádu jednotek až desítek Kč",
+        "price": "razítkovaná kolem 0,27 USD (běžné HZ 11¾, Pof. 17B), vzácnější HZ 13¾ : 13½ (17A) 5,47 USD (StampWorld); sada 5–60 h s HZ 11¾ razítkovaná 39 Kč (Sbírám.cz)",
         "sources": [
           {
             "title": "Peters page, Hradčany Pofis 17",
@@ -689,6 +817,14 @@
           {
             "title": "Infofila, Hradčany 60 h žlutooranžová",
             "url": "https://infofila.cz/hradcany-60-h-zlutooranzova-s-3-d-1-id-397-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1919 – Hradčany III.–IV. kresba (ČESKO-SLOVENSKÁ nad hodnotou)",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0022/"
+          },
+          {
+            "title": "Sbírám.cz – Hradčany 5–60 h, HZ 11¾, razítkované",
+            "url": "https://www.sbiram.cz/hradcany--5-60h-hradcany--hz-11-3-4-/"
           }
         ]
       },
@@ -802,7 +938,7 @@
         "catalog": "Pofis NV2",
         "box": [0.234, 0.338, 0.383, 0.437],
         "description": "Novinové známky byly úředně vydány jen nezoubkované; zoubky na tomto kusu jsou proto pravděpodobně soukromé zoubkování (vlepen do oddílu zoubkovaných 11½). Na stránce jsou dva takové kusy, oba razítkované, první v tmavě zeleném odstínu.",
-        "price": "razítkovaná v řádu korun; soukromé zoubkování se oceňuje zhruba jako nezoubkovaná známka",
+        "price": "razítkovaná kolem 0,50 Kč (Pof. NV2, katalog Pofis podle Infofila); soukromé zoubkování se oceňuje zhruba jako nezoubkovaná známka",
         "sources": [
           {
             "title": "Infofila, Novinové – sokol v letu 5 h zelená",
@@ -878,7 +1014,7 @@
         "catalog": "Pofis 154",
         "box": [0.19, 0.15, 0.302, 0.241],
         "description": "Alegorie republiky – žena trhající okovy, knihtisk České grafické Unie. Vlepena v řádku pro řádkové zoubkování 13¾ (Pof. 154B, výrazně dražší); zoubkování z fotografie ověřit nelze, běžná je hřebenová 14. Lehké razítko.",
-        "price": "razítkovaná kolem 0,50 Kč (katalog); pravé ŘZ 13¾ (154B) v katalogu řádově tisíce Kč",
+        "price": "razítkovaná kolem 0,50 Kč (běžné HZ 14, katalog Pofis podle Infofila); pravé ŘZ 13¾ (154B) je vzácné – kus 154B I v aukci Burda kat. 4 500 Kč",
         "sources": [
           {
             "title": "Infofila.cz, Osvobozená republika 40 h hnědá",
@@ -1101,7 +1237,7 @@
         "year": "1925–1926",
         "box": [0.146, 0.468, 0.268, 0.565],
         "description": "Portrét podle Maxe Švabinského, ocelotisk (rytec J. Goldschmied); v katalogu Pofis 190–203 podle typu, formátu, zoubkování a průsvitky, z fotografie typ neurčuji. Na stránce jsou tři kusy – tento s vlnovkovým strojovým razítkem částečně překrývá předtisk, další dva jsou vlepeny na levém a pravém okraji řádku.",
-        "price": "razítkovaná běžné typy v řádu korun; vzácné typy a průsvitky stovky až tisíce Kč",
+        "price": "razítkovaná kolem 0,50–1 Kč (běžné typy Pof. 190–203, katalog Pofis podle Infofila); se svislou průsvitkou 4,38 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, T. G. Masaryk na československých poštovních známkách",
@@ -1114,6 +1250,18 @@
           {
             "title": "Burda Auction, Masaryk 1923–1926",
             "url": "https://www.burda-auction.com/cz/salova-aukce-38/show/1396/filatelie-csr-i-masaryk-1923_1926/"
+          },
+          {
+            "title": "Infofila, ceník známek – T. G. Masaryk 1 Kč červená (Pofis 190)",
+            "url": "https://www.infofila.cz/75-narozeniny-t-g-masaryka-1-kc-cervena-s-3-d-1-id-1287-cenik-znamek"
+          },
+          {
+            "title": "Infofila, ceník známek – T. G. Masaryk 1 Kč červená (Pofis 199)",
+            "url": "https://www.infofila.cz/75-narozeniny-t-g-masaryka-1-kc-cervena-s-3-d-1-id-1292-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1925–1926 – T. G. Masaryk, rytina s průsvitkou",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0219/"
           }
         ]
       },
@@ -1123,7 +1271,7 @@
         "year": "1925–1926",
         "box": [0.655, 0.698, 0.772, 0.79],
         "description": "Stejná výplatní série, hodnota 3 Kč (Pofis 192, 196 nebo 198 podle typu a formátu; typ neurčen). Vlepena v řadě trojkorunových typů, s denním razítkem (čitelné jen \"…CHOV…\").",
-        "price": "razítkovaná běžné typy kolem desítek Kč, vzácné průsvitky typu I mnohem víc",
+        "price": "razítkovaná kolem 0,55–1,09 USD podle typu (StampWorld: menší obraz bez průsvitky 0,55 USD, s vodorovnou průsvitkou 1,09 USD), vzácná svislá průsvitka 21,89 USD",
         "sources": [
           {
             "title": "Philashop.cz, Masaryk 1925–1926 rytina, typy a průsvitky",
@@ -1132,6 +1280,14 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých poštovních známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "StampWorld, Československo 1925–1926 – Masaryk, linkované pozadí",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0219/"
+          },
+          {
+            "title": "StampWorld, Československo 1925–1926 – Masaryk, obraz 18¾ × 22 mm",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0223/"
           }
         ]
       }
@@ -1147,7 +1303,7 @@
         "catalog": "Pofis NV9",
         "box": [0.03, 0.49, 0.173, 0.585],
         "description": "Novinová známka Sokol v letu podle Alfonse Muchy z roku 1918, přetištěná modrou hodnotou 5 a dvěma hvězdičkami přes původní hodnotu 2 h. Nezoubkovaný (stříhaný) kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 8 Kč, nepoužitá s nálepkou 12 Kč (katalog Pofis podle Infofila); StampWorld razítkovaná 0,82 USD",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1156,6 +1312,14 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – novinové výpotřební vydání 5/2 h zelená (Pofis NV9)",
+            "url": "https://www.infofila.cz/novinove-vypotrebni-vydani-5-2-h-zelena-s-3-d-4-id-715-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1925 – novinová 5/2 h přetisk",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0218/"
           }
         ]
       },
@@ -1166,7 +1330,7 @@
         "catalog": "Pofis NV11",
         "box": [0.075, 0.606, 0.243, 0.689],
         "description": "Spěšná známka Alfonse Muchy z roku 1919 (2 h fialová na nažloutlém papíru) s přetiskem \"NOVINY\" a hodnotou 5. Nezoubkovaná, razítko s datem pravděpodobně z roku 1926.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 0,50 Kč (katalog Pofis podle Infofila); StampWorld razítkovaná 0,27 USD",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1175,6 +1339,14 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – novinové výpotřební vydání na spěšných 5/2 h (Pofis NV11)",
+            "url": "https://www.infofila.cz/novinove-vypotrebni-vydani-na-spesnych-5-2-h-zelen-s-3-d-4-id-717-cenik-znamek"
+          },
+          {
+            "title": "StampWorld, Československo 1926 – spěšné známky s přetiskem NOVINY",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0226/"
           }
         ]
       }
@@ -1190,7 +1362,7 @@
         "catalog": "Pofis 204",
         "box": [0.349, 0.103, 0.471, 0.193],
         "description": "Masaryk podle Maxe Švabinského v pozměněné kresbě, ocelotisk na papíru s průsvitkou. Kus s okrajovým razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); nepoužitá s nálepkou u obchodníka 34 Kč (Znamky.cz)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1199,6 +1371,14 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "StampWorld, Československo 1926–1927 – T. G. Masaryk 50 h a 60 h",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0233/"
+          },
+          {
+            "title": "Znamky.cz – Známka ČSR, T. G. Masaryk s průsvitkou 50 h, Pof. 204* (nabídka)",
+            "url": "https://www.znamky.cz/znamka-sr-75-narozeniny-prezidenta-t-g-masaryka-s-prusvitkou-50h-pof-204-17902"
           }
         ]
       },
@@ -1209,7 +1389,7 @@
         "catalog": "Pofis 214",
         "box": [0.152, 0.505, 0.266, 0.591],
         "description": "Série Hrady, krajiny a města s průsvitkou; na známce nápis KARLŮV TÝN. Na stránce jsou 2 kusy, první s razítkem z roku 1928.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 5 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města s průsvitkou",
@@ -1218,6 +1398,10 @@
           {
             "title": "Burda Auction, výplatní vydání 1926–1929",
             "url": "https://www.burda-auction.com/en/public-auction-84/show/1397/philately-czechoslovakia-1918_1939-posta-ceskoslovenska-1919-overprint-issue--austrian-express-1916_1917-general-issues-1926_1929/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 1,50 Kč červená (Pofis 214)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-1-50-kc-cervena-s-3-d-1-id-539-cenik-znamek"
           }
         ]
       },
@@ -1228,7 +1412,7 @@
         "catalog": "Pofis 215",
         "box": [0.569, 0.507, 0.681, 0.594],
         "description": "Série Hrady, krajiny a města s průsvitkou, nápis KARLŮV TÝN. Lehké razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 1,50 Kč, nepoužitá s nálepkou 50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města s průsvitkou",
@@ -1237,6 +1421,10 @@
           {
             "title": "Burda Auction, výplatní vydání 1926–1929",
             "url": "https://www.burda-auction.com/en/public-auction-84/show/1397/philately-czechoslovakia-1918_1939-posta-ceskoslovenska-1919-overprint-issue--austrian-express-1916_1917-general-issues-1926_1929/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 2,50 Kč modrá (Pofis 215)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-2-50-kc-modra-s-3-d-1-id-540-cenik-znamek"
           }
         ]
       },
@@ -1247,7 +1435,7 @@
         "catalog": "Pofis 211",
         "box": [0.704, 0.51, 0.817, 0.595],
         "description": "Oravský hrad, série Hrady, krajiny a města s průsvitkou. Na stránce jsou 2 kusy.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 4 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města s průsvitkou",
@@ -1256,6 +1444,10 @@
           {
             "title": "Burda Auction, výplatní vydání 1926–1929",
             "url": "https://www.burda-auction.com/en/public-auction-84/show/1397/philately-czechoslovakia-1918_1939-posta-ceskoslovenska-1919-overprint-issue--austrian-express-1916_1917-general-issues-1926_1929/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 40 h hnědá (Pofis 211)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-40-h-hneda-s-3-d-1-id-536-cenik-znamek"
           }
         ]
       },
@@ -1266,7 +1458,7 @@
         "catalog": "Pofis 210",
         "box": [0.181, 0.614, 0.303, 0.7],
         "description": "Hrad Pernštejn podle obrazu F. T. Šimona, série s průsvitkou. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 3 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města s průsvitkou",
@@ -1275,6 +1467,10 @@
           {
             "title": "Burda Auction, výplatní vydání 1926–1929",
             "url": "https://www.burda-auction.com/en/public-auction-84/show/1397/philately-czechoslovakia-1918_1939-posta-ceskoslovenska-1919-overprint-issue--austrian-express-1916_1917-general-issues-1926_1929/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 30 h zelená (Pofis 210)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-30-h-zelena-s-3-d-1-id-535-cenik-znamek"
           }
         ]
       },
@@ -1285,7 +1481,7 @@
         "catalog": "Pofis 226",
         "box": [0.484, 0.72, 0.695, 0.81],
         "description": "Pohled na Hradčany přes Vltavu, série Praha a Tatry s průsvitkou. Na stránce jsou 2 kusy, oba s razítkem pošty Zaječí (?) z roku 1928.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 15 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Praha a Tatry s průsvitkou",
@@ -1294,6 +1490,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – Praha, Tatry – 3 Kč červená (Pofis 226)",
+            "url": "https://www.infofila.cz/praha-tatry-3-kc-cervena-s-3-d-1-id-553-cenik-znamek"
           }
         ]
       }
@@ -1309,7 +1509,7 @@
         "catalog": "Pofis 207",
         "box": [0.522, 0.221, 0.628, 0.307],
         "description": "Vydání bez průsvitky z roku 1927, ocelotisk podle Maxe Švabinského. Kus s lehkým razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 4 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1318,6 +1518,10 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "Infofila, ceník známek – T. G. Masaryk 60 h fialová (Pofis 207)",
+            "url": "https://www.infofila.cz/75-narozeniny-t-g-masaryka-60-h-fialova-s-3-d-1-id-1297-cenik-znamek"
           }
         ]
       },
@@ -1328,7 +1532,7 @@
         "catalog": "Pofis 208",
         "box": [0.663, 0.221, 0.776, 0.311],
         "description": "Nová hodnota vydání bez průsvitky. Na stránce jsou 2 kusy, oba razítkované.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); nepoužitá s nálepkou u obchodníka 45 Kč (Znamky.cz)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1337,6 +1541,14 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "StampWorld, Československo 1927 – T. G. Masaryk 1 Kč",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0247/"
+          },
+          {
+            "title": "Znamky.cz – Známka ČSR, T. G. Masaryk bez průsvitky 1 Kč, Pof. 208* (nabídka)",
+            "url": "https://www.znamky.cz/znamka-csr-75-narozeniny-prezidenta-t-g-masaryka-bez-prusvitky-pof-208-1-kc-33901"
           }
         ]
       },
@@ -1347,7 +1559,7 @@
         "catalog": "Pofis 216A",
         "box": [0.291, 0.365, 0.399, 0.456],
         "description": "Hodnota 20 h vyšla jen jako svitková známka (pro automaty), bez průsvitky. Na stránce jsou 2 kusy.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 1 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1356,6 +1568,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 20 h oranžová (Pofis 216)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-20-h-oranzova-s-3-d-1-id-541-cenik-znamek"
           }
         ]
       },
@@ -1366,7 +1582,7 @@
         "catalog": "Pofis 217",
         "box": [0.44, 0.367, 0.561, 0.459],
         "description": "Série Hrady, krajiny a města na papíru bez průsvitky. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 2 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1375,6 +1591,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 30 h zelená (Pofis 217)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-30-h-zelena-s-3-d-1-id-542-cenik-znamek"
           }
         ]
       },
@@ -1385,7 +1605,7 @@
         "catalog": "Pofis 219",
         "box": [0.824, 0.371, 0.935, 0.459],
         "description": "Strahovský klášter, předloha pořízena fotografií a upravena fotomontáží. Na stránce jsou 2 kusy, horní s razítkem Zaječí (?).",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 5 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1394,6 +1614,10 @@
           {
             "title": "Burda Auction, výplatní vydání 1926–1929",
             "url": "https://www.burda-auction.com/en/public-auction-84/show/1397/philately-czechoslovakia-1918_1939-posta-ceskoslovenska-1919-overprint-issue--austrian-express-1916_1917-general-issues-1926_1929/"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 1,20 Kč červenofialová (Pofis 219)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-1-20-kc-cervenofialova-s-3-d-1-id-544-cenik-znamek"
           }
         ]
       },
@@ -1404,7 +1628,7 @@
         "catalog": "Pofis 218",
         "box": [0.44, 0.477, 0.561, 0.573],
         "description": "Oravský hrad, vydání bez průsvitky. Výrazné razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 6 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1413,6 +1637,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 40 h hnědá (Pofis 218)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-40-h-hneda-s-3-d-1-id-543-cenik-znamek"
           }
         ]
       },
@@ -1423,7 +1651,7 @@
         "catalog": "Pofis 221",
         "box": [0.106, 0.576, 0.214, 0.67],
         "description": "Větší hodnota série bez průsvitky s hradem Pernštejn. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 5 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1432,6 +1660,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 2 Kč zelená (Pofis 221)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-2-kc-zelena-s-3-d-1-id-546-cenik-znamek"
           }
         ]
       },
@@ -1442,7 +1674,7 @@
         "catalog": "Pofis 223",
         "box": [0.507, 0.58, 0.628, 0.675],
         "description": "Vydání bez průsvitky; vzácnější typ má číslo Pofis 222, běžný kus je pravděpodobně 223.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (Pof. 223), vzácnější Pof. 222 razítkovaná 1,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Hrady, krajiny a města bez průsvitky",
@@ -1451,6 +1683,14 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 2,50 Kč modrá (Pofis 223)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-2-50-kc-modra-s-3-d-1-id-548-cenik-znamek"
+          },
+          {
+            "title": "Infofila, ceník známek – Hrady, krajiny, města – 2,50 Kč modrá (Pofis 222)",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-2-50-kc-modra-s-3-d-1-id-547-cenik-znamek"
           }
         ]
       },
@@ -1461,7 +1701,7 @@
         "catalog": "Pofis 224",
         "box": [0.659, 0.582, 0.776, 0.675],
         "description": "Dodatková hodnota série Hrady, krajiny a města bez průsvitky. Na stránce jsou 2 kusy.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I 1930–1939",
@@ -1470,6 +1710,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 224: Hrady, krajiny, města - 3 Kč hnědá",
+            "url": "https://www.infofila.cz/hrady-krajiny-mesta-3-kc-hneda-s-3-d-1-id-549-cenik-znamek"
           }
         ]
       },
@@ -1480,7 +1724,7 @@
         "catalog": "Pofis 254",
         "box": [0.028, 0.805, 0.152, 0.911],
         "description": "Série Města a krajiny, katedrála sv. Petra a Pavla v Brně, rytina Karla Seizingera. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 1 Kč, nepoužitá s nálepkou 12 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1489,6 +1733,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – Města a krajiny – Brno (Pofis 254)",
+            "url": "https://www.infofila.cz/mesta-a-krajiny-brno-s-3-d-1-id-581-cenik-znamek"
           }
         ]
       }
@@ -1498,13 +1746,13 @@
     "note": "Stránka 34 alba: Jubilejní známky 1928, Sv. Václav 1929 a Státní znak 1929–1931. Černá vyobrazení (30 h Hradec Králové, 10 h státní znak) jsou předtisky alba.",
     "stamps": [
       {
-        "name": "10 let ČSR, Užhorod 60 h oranžová",
+        "name": "10 let ČSR, Jasiňa 60 h oranžová",
         "country": "Československo",
         "year": "1928",
         "catalog": "Pofis 236",
         "box": [0.595, 0.026, 0.761, 0.111],
         "description": "Jubilejní série k 10. výročí republiky, rytina Karla Seizingera. Kus nese strojové propagační razítko \"KUPUJTE LOSY TŘÍDNÍ LOTERIE\".",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 1,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, 10. výročí vzniku ČSR",
@@ -1513,6 +1761,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – 10. výročí vzniku ČSR – Jasiňa (Pofis 236)",
+            "url": "https://www.infofila.cz/10-vyroci-vzniku-csr-jasina-s-3-d-1-id-563-cenik-znamek"
           }
         ]
       },
@@ -1523,7 +1775,7 @@
         "catalog": "Pofis 237",
         "box": [0.796, 0.025, 0.954, 0.11],
         "description": "Zámek Hluboká, jubilejní série 1928. Na stránce jsou 2 kusy, horní se stejným loterijním propagačním razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 1,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, 10. výročí vzniku ČSR",
@@ -1532,6 +1784,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – 10. výročí vzniku ČSR – Hluboká (Pofis 237)",
+            "url": "https://www.infofila.cz/10-vyroci-vzniku-csr-hluboka-s-3-d-1-id-564-cenik-znamek"
           }
         ]
       },
@@ -1542,7 +1798,7 @@
         "catalog": "Pofis 235",
         "box": [0.396, 0.108, 0.561, 0.196],
         "description": "Budova telefonní ústředny v Praze, jubilejní série 1928. Lehké razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč, nepoužitá s nálepkou 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, 10. výročí vzniku ČSR",
@@ -1551,6 +1807,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – 10. výročí vzniku ČSR – Praha (Pofis 235)",
+            "url": "https://www.infofila.cz/10-vyroci-vzniku-csr-praha-s-3-d-1-id-562-cenik-znamek"
           }
         ]
       },
@@ -1561,7 +1821,7 @@
         "catalog": "Pofis 239",
         "box": [0.246, 0.21, 0.386, 0.313],
         "description": "Katedrála sv. Petra a Pavla v Brně, jubilejní série 1928. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 2 Kč, nepoužitá s nálepkou 5 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, 10. výročí vzniku ČSR",
@@ -1570,6 +1830,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník známek – 10. výročí vzniku ČSR – Brno (Pofis 239)",
+            "url": "https://www.infofila.cz/10-vyroci-vzniku-csr-brno-s-3-d-1-id-566-cenik-znamek"
           }
         ]
       },
@@ -1580,7 +1844,7 @@
         "catalog": "Pofis 241",
         "box": [0.414, 0.216, 0.542, 0.32],
         "description": "Portrét prezidenta Masaryka s letopočty 1918 a 1928 po stranách. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná kolem 2 Kč, nepoužitá s nálepkou 16 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, 10. výročí vzniku ČSR",
@@ -1589,6 +1853,10 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "Infofila, ceník známek – 10. výročí vzniku ČSR – T. G. Masaryk (Pofis 241)",
+            "url": "https://www.infofila.cz/10-vyroci-vzniku-csr-t-g-masaryk-s-3-d-1-id-568-cenik-znamek"
           }
         ]
       },
@@ -1599,7 +1867,7 @@
         "catalog": "Pofis 243",
         "box": [0.234, 0.379, 0.372, 0.486],
         "description": "Série k 1000. výročí smrti sv. Václava (929–1929), kníže na koni s praporcem. Okrajové razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
@@ -1608,6 +1876,10 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 243: 1000. výročí smrti sv. Václava - 50 h zelená",
+            "url": "https://www.infofila.cz/1000-vyroci-smrti-sv-vaclava-50-h-zelena-s-3-d-1-id-570-cenik-znamek"
           }
         ]
       },
@@ -1618,7 +1890,7 @@
         "catalog": "Pofis 248",
         "box": [0.013, 0.686, 0.135, 0.777],
         "description": "Malý státní znak, rytina Karla Seizingera. Na stránce jsou 3 kusy.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I 1930–1939",
@@ -1627,6 +1899,10 @@
           {
             "title": "Znamky.cz, Státní znak",
             "url": "https://www.znamky.cz/filatelie/katalog-znamek/csr/statni-znak"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 248: Státní znak - 5 h modrá",
+            "url": "https://www.infofila.cz/statni-znak-5-h-modra-s-3-d-1-id-575-cenik-znamek"
           }
         ]
       },
@@ -1637,7 +1913,7 @@
         "catalog": "Pofis 249",
         "box": [0.17, 0.777, 0.292, 0.864],
         "description": "Malý státní znak; kus s razítkem leží pod černým předtiskem alba.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I 1930–1939",
@@ -1646,6 +1922,10 @@
           {
             "title": "Znamky.cz, Státní znak",
             "url": "https://www.znamky.cz/filatelie/katalog-znamek/csr/statni-znak"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 249: Státní znak - 10 h hnědá",
+            "url": "https://www.infofila.cz/statni-znak-10-h-hneda-s-3-d-1-id-576-cenik-znamek"
           }
         ]
       },
@@ -1656,7 +1936,7 @@
         "catalog": "Pofis 250",
         "box": [0.321, 0.688, 0.449, 0.782],
         "description": "Malý státní znak, vydání 1929. Pruhové (rušicí) razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Státní znak",
@@ -1665,6 +1945,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 250: Státní znak - 20 h červená",
+            "url": "https://www.infofila.cz/statni-znak-20-h-cervena-s-3-d-1-id-577-cenik-znamek"
           }
         ]
       },
@@ -1675,7 +1959,7 @@
         "catalog": "Pofis 251",
         "box": [0.477, 0.689, 0.598, 0.783],
         "description": "Malý státní znak, vydání 1929. Kus s razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Státní znak",
@@ -1684,6 +1968,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 251: Státní znak - 25 h zelená",
+            "url": "https://www.infofila.cz/statni-znak-25-h-zelena-s-3-d-1-id-578-cenik-znamek"
           }
         ]
       },
@@ -1694,7 +1982,7 @@
         "catalog": "Pofis 252",
         "box": [0.635, 0.69, 0.759, 0.784],
         "description": "Malý státní znak, vydání 1929. Pruhové razítko.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Státní znak",
@@ -1703,6 +1991,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 252: Státní znak - 30 h fialová",
+            "url": "https://www.infofila.cz/statni-znak-30-h-fialova-s-3-d-1-id-579-cenik-znamek"
           }
         ]
       },
@@ -1713,7 +2005,7 @@
         "catalog": "Pofis 253",
         "box": [0.79, 0.691, 0.916, 0.786],
         "description": "Malý státní znak, vydání 1929. Na stránce jsou 2 kusy.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, Státní znak",
@@ -1722,6 +2014,10 @@
           {
             "title": "Znamky.cz, katalog ČSR I s cenovými úrovněmi",
             "url": "https://www.znamky.cz/csr"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 253: Státní znak - 40 h hnědá",
+            "url": "https://www.infofila.cz/statni-znak-40-h-hneda-s-3-d-1-id-580-cenik-znamek"
           }
         ]
       }
@@ -1737,7 +2033,7 @@
         "catalog": "Pofis 258",
         "box": [0.084, 0.005, 0.197, 0.09],
         "description": "Nový portrét prezidenta, rytina Karla Seizingera, ocelotisk. Na stránce jsou 3 kusy, většinou s lehkým razítkem.",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I 1930–1939",
@@ -1746,6 +2042,10 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 258: T. G. Masaryk - 50 h zelená",
+            "url": "https://www.infofila.cz/t-g-masaryk-50-h-zelena-s-3-d-1-id-585-cenik-znamek"
           }
         ]
       },
@@ -1756,7 +2056,7 @@
         "catalog": "Pofis 260",
         "box": [0.511, 0.002, 0.629, 0.088],
         "description": "Stejná série jako 50 h. Na stránce jsou 2 kusy: horní s razítkem z 24. 8. 1934, dolní s razítkem pošty Břeclav (?).",
-        "price": "razítkovaná orientačně do 50 Kč (nejnižší cenová úroveň v katalogu Znamky.cz), běžný kus spíš v řádu korun",
+        "price": "razítkovaná 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Znamky.cz, katalog ČSR I 1930–1939",
@@ -1765,6 +2065,10 @@
           {
             "title": "Wikipedie, T. G. Masaryk na československých známkách",
             "url": "https://cs.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk_na_%C4%8Deskoslovensk%C3%BDch_po%C5%A1tovn%C3%ADch_zn%C3%A1mk%C3%A1ch"
+          },
+          {
+            "title": "Infofila, ceník – Pofis 260: T. G. Masaryk - 1 Kč červená",
+            "url": "https://www.infofila.cz/t-g-masaryk-1-kc-cervena-s-3-d-1-id-587-cenik-znamek"
           }
         ]
       }
@@ -2480,7 +2784,7 @@
         "year": "1945",
         "box": [0.85, 0.065, 0.968, 0.272],
         "description": "Poválečná nezoubkovaná novinová známka s roznašečem novin s poštovní trubkou (knihtisk), už s měnou Kčs; pravděpodobně Pofis NV31. Razítkovaná.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Burda Auction, ČSR 1945–1992 (Pof. NV24 novinová 10 h 1945)",
@@ -2489,6 +2793,10 @@
           {
             "title": "Scott 2005, Czechoslovakia – Newspaper Delivery Boy 1945",
             "url": "http://burgzt.brigin.lt/pasto_zenklai/katalogai/Scott/Scott%202005%20Postage%20Stamp%20Catalogue%20~%20Czechoslovakia.pdf"
+          },
+          {
+            "title": "StampWorld, Československo 1945–1947 – novinové Roznašeč",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0476/"
           }
         ]
       },
@@ -2499,7 +2807,7 @@
         "catalog": "Pofis NV24",
         "box": [0.287, 0.286, 0.403, 0.477],
         "description": "Nižší hodnota stejné poválečné novinové série Roznašeč novin, nezoubkovaná, s kruhovým denním razítkem.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Burda Auction, ČSR 1945–1992 (Pof. NV24 novinová 10 h 1945)",
@@ -2508,6 +2816,10 @@
           {
             "title": "Scott 2005, Czechoslovakia – Newspaper Delivery Boy 1945",
             "url": "http://burgzt.brigin.lt/pasto_zenklai/katalogai/Scott/Scott%202005%20Postage%20Stamp%20Catalogue%20~%20Czechoslovakia.pdf"
+          },
+          {
+            "title": "StampWorld, Československo 1945–1947 – novinové Roznašeč",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g0476/"
           }
         ]
       },
@@ -2518,7 +2830,7 @@
         "catalog": "Pofis NV15",
         "box": [0.377, 0.53, 0.49, 0.722],
         "description": "Holubice byly vydány nezoubkované; zoubkované kusy jsou pravděpodobně se soukromým (neúředním) zoubkováním, kterým si velcí odesílatelé novin usnadňovali oddělování známek. Na stránce jsou 2 kusy, druhý vlevo dole s okrajem archu.",
-        "price": "razítkovaná kolem 0,50 Kč jako běžná známka; soukromá zoubkování jsou levná specializace",
+        "price": "razítkovaná se soukromým zoubkováním kolem 0,30 € (podobný kus na Delcampe); nezoubkovaná NV15 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Infofila.cz, Novinové Holubice 5 h",
@@ -2527,6 +2839,10 @@
           {
             "title": "Burda Auction, novinové známky ČSR I – informace k emisím",
             "url": "https://www.burda-auction.com/en/public-auction-71/show/1401/philately-czechoslovakia-1918_1939-hradcany-issue-_-entires-newspaper-stamps"
+          },
+          {
+            "title": "Delcampe, Holubice 5 h se soukromým zoubkováním",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/newspaper-stamps/czechoslovakia-1937-newspaper-stamp-dove-in-flight-5-h-mi-365-private-perforation-2457425636.html"
           }
         ]
       },
@@ -2537,7 +2853,7 @@
         "catalog": "Pofis NV18",
         "box": [0.491, 0.517, 0.603, 0.706],
         "description": "Stejně jako 5 h vedle pravděpodobně se soukromým zoubkováním. Razítkovaná.",
-        "price": "razítkovaná kolem 0,50 Kč jako běžná známka; soukromá zoubkování jsou levná specializace",
+        "price": "razítkovaná se soukromým zoubkováním kolem 0,30 € (podobná 5 h na Delcampe); nezoubkovaná NV18 0,50 Kč (katalog Pofis podle Infofila)",
         "sources": [
           {
             "title": "Infofila.cz, Novinové Holubice 10 h",
@@ -2546,6 +2862,10 @@
           {
             "title": "Burda Auction, novinové známky ČSR I – informace k emisím",
             "url": "https://www.burda-auction.com/en/public-auction-71/show/1401/philately-czechoslovakia-1918_1939-hradcany-issue-_-entires-newspaper-stamps"
+          },
+          {
+            "title": "Delcampe, Holubice 5 h se soukromým zoubkováním",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/newspaper-stamps/czechoslovakia-1937-newspaper-stamp-dove-in-flight-5-h-mi-365-private-perforation-2457425636.html"
           }
         ]
       }

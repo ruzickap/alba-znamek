@@ -234,7 +234,7 @@
         "catalog": "Mi. 60",
         "box": [0.084, 0.17, 0.331, 0.413],
         "description": "Výplatní série se státním znakem (lvi držící štít pod korunou) v ornamentálním rámu, průsvitka vodorovné vlnovky. Kruhové razítko.",
-        "price": "razítkovaná v řádu haléřů až korun (kolem £0,05, €0,29–1)",
+        "price": "razítkovaná kolem 0,27–0,55 USD (StampWorld; bílý / načervenalý papír)",
         "sources": [
           {
             "title": "J. Barefoot, ceník Německé státy (Bavorsko)",
@@ -247,6 +247,10 @@
           {
             "title": "Satura shop, Bayern Staatswappen",
             "url": "https://satura-shop.com/Briefmarken/Deutschland/Altdeutschland/Bayern/Bayern-1849-bis-1911-Staatswappen"
+          },
+          {
+            "title": "StampWorld, Bavorsko 1888–1900 – státní znak, zoubkování 14",
+            "url": "https://www.stampworld.com/en/stamps/Bavaria/Postage-stamps/g0059/"
           }
         ]
       },
@@ -257,7 +261,7 @@
         "catalog": "Mi. 61",
         "box": [0.349, 0.18, 0.601, 0.431],
         "description": "Stejná série, 5 feniků byl poplatek za tiskopis a místní pohlednici. Kruhové razítko, dole čitelná část data \"…-12\".",
-        "price": "razítkovaná v řádu haléřů až korun (kolem £0,05, €0,29–1)",
+        "price": "razítkovaná kolem 0,27–0,55 USD (StampWorld; bílý / načervenalý papír)",
         "sources": [
           {
             "title": "J. Barefoot, ceník Německé státy (Bavorsko)",
@@ -270,6 +274,10 @@
           {
             "title": "Satura shop, Bayern Staatswappen",
             "url": "https://satura-shop.com/Briefmarken/Deutschland/Altdeutschland/Bayern/Bayern-1849-bis-1911-Staatswappen"
+          },
+          {
+            "title": "StampWorld, Bavorsko 1888–1900 – státní znak, zoubkování 14",
+            "url": "https://www.stampworld.com/en/stamps/Bavaria/Postage-stamps/g0059/"
           }
         ]
       },
@@ -369,7 +377,7 @@
         "year": "1932",
         "box": [0.021, 0.057, 0.131, 0.149],
         "description": "Výplatní známka \"Mír\" – žena s olivovou ratolestí podle Paula Alberta Laurense (Yvert 284A). Bez čitelného razítka.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná i nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie (fr), Type Paix",
@@ -378,6 +386,10 @@
           {
             "title": "phil-ouest.com, typ Paix",
             "url": "https://www.phil-ouest.com/m.Timbres.php?Cas=Dep&Dept=Paix"
+          },
+          {
+            "title": "StampWorld, Francie 1932–1933 – typ Paix",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0265/"
           }
         ]
       },
@@ -387,7 +399,7 @@
         "year": "1926–1932",
         "box": [0.029, 0.147, 0.133, 0.236],
         "description": "Semeuse lignée (Yvert 199) – sazba za vnitrostátní dopis; patří k nejběžnějším francouzským známkám.",
-        "price": "razítkovaná v řádu haléřů až korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Philatélie française, Semeuse sur fond ligné",
@@ -396,6 +408,10 @@
           {
             "title": "francephilatelie.com, Semeuses lignées 1924–28",
             "url": "https://www.francephilatelie.com/varietes-12-les-semeuses-lignees-de-1924-28"
+          },
+          {
+            "title": "StampWorld, Francie 1924–1926 – Rozsévačka, nové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0153/"
           }
         ]
       },
@@ -405,11 +421,15 @@
         "year": "1903–1907",
         "box": [0.143, 0.146, 0.25, 0.236],
         "description": "Semeuse lignée (Yvert 132) podle sochaře Oscara Rotyho, pozadí s vycházejícím sluncem. Kruhové denní razítko.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 1,64 USD (StampWorld)",
         "sources": [
           {
             "title": "Philatélie française, Semeuse sur fond ligné",
             "url": "https://www.philateliefrancaise.fr/m.Series.php?Nom_serie=Semeuse_fond_ligne"
+          },
+          {
+            "title": "StampWorld, Francie 1903 – Rozsévačka na linkovaném pozadí",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0107/"
           }
         ]
       },
@@ -455,11 +475,15 @@
         "year": "1921–1927",
         "box": [0.251, 0.239, 0.352, 0.329],
         "description": "Semeuse camée v pozdější zelené barvě (Yvert 159). Razítko jen na okraji.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "The Stamp Forum, France Sower series",
             "url": "https://thestampforum.boards.net/thread/7073/france-sower-series?page=4"
+          },
+          {
+            "title": "StampWorld, Francie 1922 – Rozsévačka 10 c zelená",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0137/"
           }
         ]
       },
@@ -469,11 +493,15 @@
         "year": "1924–1932",
         "box": [0.354, 0.239, 0.458, 0.329],
         "description": "Semeuse camée (Yvert 189). Vlnkové strojové razítko.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "francephilatelie.com, Semeuse camée 1906–1907",
             "url": "https://www.francephilatelie.com/les-semi-modernes/semeuse-n-134-au-n-142"
+          },
+          {
+            "title": "StampWorld, Francie 1925–1926 – Rozsévačka, nové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0178/"
           }
         ]
       },
@@ -483,11 +511,15 @@
         "year": "1924–1932",
         "box": [0.567, 0.239, 0.672, 0.329],
         "description": "Semeuse camée (Yvert 190); její odstín slouží v katalogu Yvert jako vzor barvy \"lilas-rose\". Kruhové razítko.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie (fr), Yvert et Tellier – nuancier",
             "url": "https://fr.wikipedia.org/wiki/Yvert_et_Tellier"
+          },
+          {
+            "title": "StampWorld, Francie 1925–1926 – Rozsévačka, nové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0178/"
           }
         ]
       },
@@ -515,11 +547,19 @@
         "year": "1921–1925",
         "box": [0.882, 0.241, 0.984, 0.332],
         "description": "Pravděpodobně Semeuse camée 30 c červená (Yvert 160) – první číslice hodnoty je zakrytá razítkem. Pařížské strojové propagační razítko s nápisem \"…NUMÉRO … ARRONDISSEMENT\" (výzva uvádět číslo obvodu v adrese).",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 1,64 USD (StampWorld); kdyby šlo o 10 c červenou, jen 0,27 USD",
         "sources": [
           {
             "title": "Wikipedie (fr), Yvert et Tellier – nuancier",
             "url": "https://fr.wikipedia.org/wiki/Yvert_et_Tellier"
+          },
+          {
+            "title": "StampWorld, Francie 1922 – Rozsévačka 30 c červená",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0136/"
+          },
+          {
+            "title": "StampWorld, Francie 1906–1920 – Rozsévačka na plném pozadí",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0113/"
           }
         ]
       },
@@ -566,11 +606,15 @@
         "year": "1900–1902",
         "box": [0.045, 0.513, 0.152, 0.598],
         "description": "Pravděpodobně první verze typu Mouchon z roku 1900 (Yvert 117) – alegorie Republiky s deskou \"Droits de l'Homme\". Kruhové razítko s departementem Charente-Inférieure.",
-        "price": "cena nedohledána",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "francephilatelie.com, typ Mouchon 1902",
             "url": "https://www.francephilatelie.com/les-semi-modernes/mouchon-n-124-au-n-128"
+          },
+          {
+            "title": "StampWorld, Francie 1900 – typ Mouchon",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0092/"
           }
         ]
       },
@@ -580,7 +624,7 @@
         "year": "1902–1920",
         "box": [0.154, 0.505, 0.26, 0.598],
         "description": "Známka francouzských poštovních úřadů v Osmanské říši s nápisy \"POSTE FRANÇAISE\" a \"LEVANT\". Tento kus má perfin – děrovaná písmena firmy.",
-        "price": "cena nedohledána",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "francephilatelie.com, typ Mouchon 1902 (užití pro Levantu)",
@@ -589,6 +633,10 @@
           {
             "title": "The Perfin Society, co je perfin",
             "url": "https://perfinsoc.org.uk/introduction-to-perfins"
+          },
+          {
+            "title": "StampWorld, francouzská pošta v Osmanské říši 1902–1903 – LEVANT",
+            "url": "https://www.stampworld.com/en/stamps/French-Post-Turkish-Empire/Postage-stamps/g0008/"
           }
         ]
       },
@@ -656,11 +704,15 @@
         "year": "1900–1924",
         "box": [0.059, 0.869, 0.166, 0.966],
         "description": "Nízká hodnota podle Josepha Blance – alegorie Míru a Práv s andílky (Yvert 111). Na stránce jsou 2 kusy.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "francephilatelie.com, Semeuse camée (souvislosti výplatních typů)",
             "url": "https://www.francephilatelie.com/les-semi-modernes/semeuse-n-134-au-n-142"
+          },
+          {
+            "title": "StampWorld, Francie 1900 – typ Blanc",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0087/"
           }
         ]
       },
@@ -670,11 +722,15 @@
         "year": "1900–1924",
         "box": [0.278, 0.866, 0.385, 0.962],
         "description": "Nejnižší hodnota typu Blanc (Yvert 107), sloužila k doplácení tiskovin.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "francephilatelie.com, Semeuse camée (souvislosti výplatních typů)",
             "url": "https://www.francephilatelie.com/les-semi-modernes/semeuse-n-134-au-n-142"
+          },
+          {
+            "title": "StampWorld, Francie 1900 – typ Blanc",
+            "url": "https://www.stampworld.com/en/stamps/France/Postage-stamps/g0087/"
           }
         ]
       }
@@ -792,7 +848,7 @@
         "year": "1927–1934",
         "box": [0.185, 0.3, 0.69, 0.83],
         "description": "Výplatní série se státním znakem – dvojitým (lotrinským) křížem – a obloukovým nápisem LIETUVA. Motiv se tiskl v letech 1927–1934 na papírech s několika různými průsvitkami, proto přesné katalogové číslo nelze bez průsvitky určit. Kus má výrazné kruhové denní razítko.",
-        "price": "razítkovaná pod 1 $ (podle katalogu Scott), přibližně",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, vydání 1926 i 1929); vydání 1930 0,82 USD",
         "sources": [
           {
             "title": "Big Blue 1840-1940, Lithuania",
@@ -801,6 +857,14 @@
           {
             "title": "Evert Klaseboer, katalog Litva",
             "url": "https://evertklaseboer.github.io/catalogue/vol2/html/lithu.htm"
+          },
+          {
+            "title": "StampWorld, Litva 1926 – dvojitý kříž",
+            "url": "https://www.stampworld.com/en/stamps/Lithuania/Postage-stamps/g0272/"
+          },
+          {
+            "title": "StampWorld, Litva 1930 – dvojitý kříž",
+            "url": "https://www.stampworld.com/en/stamps/Lithuania/Postage-stamps/g0295/"
           }
         ]
       }
@@ -852,7 +916,7 @@
         "catalog": "Mi. 974",
         "box": [0.124, 0.302, 0.535, 0.41],
         "description": "Série maďarských bojovníků za svobodu vydaná 15. března 1947. Portrét Ignáce Martinovicse (1755–1795), vůdce maďarských jakobínů popraveného za velezradu. Razítkovaný kus.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia, Ignác Martinovics",
@@ -861,6 +925,10 @@
           {
             "title": "Wikimedia Commons, Freedom fighters on stamps",
             "url": "https://commons.wikimedia.org/wiki/Category:Freedom_fighters_on_stamps"
+          },
+          {
+            "title": "StampWorld, Maďarsko 1947 – bojovníci za svobodu",
+            "url": "https://www.stampworld.com/en/stamps/Hungary/Postage-stamps/g0997/"
           }
         ]
       },
@@ -908,7 +976,7 @@
         "catalog": "Mi. 340",
         "box": [0.236, 0.112, 0.402, 0.214],
         "description": "První výplatní série po měnové reformě 1. prosince 1923, hodnoty v rentenpfenicích; mezi sběrateli \"Korbdeckel\" (víko košíku) podle vzoru pozadí. Razítkovaný kus.",
-        "price": "razítkovaná celá série Mi. 338–343 má katalogovou hodnotu (Michel) kolem 4,20 €, jednotlivý kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 338–343 razítkovaná 3,54 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -917,6 +985,10 @@
           {
             "title": "Primus Münzen, Deutsches Reich 1923 (Mi. 268/273, 338/343)",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – rentenpfennig",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0336/"
           }
         ]
       },
@@ -927,7 +999,7 @@
         "catalog": "Mi. 341",
         "box": [0.401, 0.112, 0.566, 0.214],
         "description": "Stejná série rentenmarkových známek z prosince 1923. Razítkovaný kus.",
-        "price": "razítkovaná celá série Mi. 338–343 má katalogovou hodnotu (Michel) kolem 4,20 €, jednotlivý kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld); celá série Mi. 338–343 razítkovaná 3,54 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -936,6 +1008,10 @@
           {
             "title": "Primus Münzen, Deutsches Reich 1923 (Mi. 268/273, 338/343)",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – rentenpfennig",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0336/"
           }
         ]
       },
@@ -946,7 +1022,7 @@
         "catalog": "Mi. 343",
         "box": [0.566, 0.112, 0.732, 0.215],
         "description": "Nejvyšší hodnota série z prosince 1923, platná až do roku 1934. Kus má kruhové denní razítko FRANKFURT (MAIN).",
-        "price": "razítkovaná celá série Mi. 338–343 má katalogovou hodnotu (Michel) kolem 4,20 €, jednotlivý kus v řádu desítek centů",
+        "price": "razítkovaná kolem 1,09 USD (StampWorld); celá série Mi. 338–343 razítkovaná 3,54 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -955,6 +1031,10 @@
           {
             "title": "Primus Münzen, Deutsches Reich 1923 (Mi. 268/273, 338/343)",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – rentenpfennig",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0336/"
           }
         ]
       },
@@ -965,7 +1045,7 @@
         "catalog": "Mi. 314A",
         "box": [0.732, 0.116, 0.89, 0.216],
         "description": "Inflační známka z října 1923 – vrchol hyperinflace, kdy dopis stál miliony marek. Kus je bez razítka.",
-        "price": "nepoužitá v řádu desítek centů; cena nedohledána",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -974,6 +1054,10 @@
           {
             "title": "suche-briefmarken.de, Korbdeckel 1923",
             "url": "https://www.suche-briefmarken.de/marken/deutsches_reich/dr1923740.html"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – Korbdeckel, milionové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0311/"
           }
         ]
       },
@@ -984,11 +1068,15 @@
         "catalog": "Mi. 47",
         "box": [0.077, 0.211, 0.242, 0.308],
         "description": "Výplatní série \"Krone/Adler\" s nápisem REICHSPOST. Kus má denní razítko z roku 1896, místo zčásti čitelné (\"…KFU…\", pravděpodobně Frankfurt).",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,82 USD (StampWorld, běžný karmínový odstín), vzácnější odstíny 2,74–5,47 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1889 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1889_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1889–1900 – koruna a orlice (Krone/Adler)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0045/"
           }
         ]
       },
@@ -999,11 +1087,15 @@
         "catalog": "Mi. 205",
         "box": [0.094, 0.305, 0.263, 0.408],
         "description": "Inflační výplatní série s poštovní trubkou v oválu. Kus je silně přerazítkovaný denním razítkem.",
-        "price": "cena nedohledána; razítkované inflační známky mají sběratelskou hodnotu jen s atestem",
+        "price": "razítkovaná kolem 1,64 USD (StampWorld); razítkované inflační známky bez zkoušky znalcem se běžně prodávají za zlomek",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – poštovní trubka, dvoubarevná",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0207/"
           }
         ]
       },
@@ -1014,11 +1106,15 @@
         "catalog": "Mi. 206",
         "box": [0.264, 0.299, 0.427, 0.401],
         "description": "Stejná série poštovní trubky z června 1922. Kus má jen slabé stopy razítka.",
-        "price": "cena nedohledána; běžná inflační známka",
+        "price": "razítkovaná kolem 1,09 USD, nepoužitá 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – poštovní trubka, dvoubarevná",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0207/"
           }
         ]
       },
@@ -1029,11 +1125,15 @@
         "catalog": "Mi. 208",
         "box": [0.432, 0.298, 0.598, 0.399],
         "description": "Stejná série poštovní trubky; hnědý tisk na nažloutlém podkladu. Kus je zřejmě nepoužitý.",
-        "price": "cena nedohledána; běžná inflační známka",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – poštovní trubka, dvoubarevná",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0207/"
           }
         ]
       },
@@ -1044,7 +1144,7 @@
         "catalog": "Mi. 268",
         "box": [0.261, 0.401, 0.43, 0.502],
         "description": "Inflační série \"Ziffern im Kreis\" s nápisem \"Einhundert\" dole. Kus je zřejmě bez razítka.",
-        "price": "nepoužitá celá série Mi. 268–273 má katalogovou hodnotu kolem 3,50 €, jeden kus v řádu desítek centů",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); celá série Mi. 268–273 nepoužitá 1,62 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -1053,6 +1153,10 @@
           {
             "title": "Primus Münzen, Deutsches Reich 1923 (Mi. 268/273, 338/343)",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – číslice v kruhu (100–1000 M)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0259/"
           }
         ]
       },
@@ -1063,11 +1167,15 @@
         "catalog": "Mi. 275",
         "box": [0.592, 0.394, 0.756, 0.495],
         "description": "Inflační známka ze září 1923 (\"50 Tausend Mark\"). Kus je bez razítka.",
-        "price": "cena nedohledána; běžná inflační známka",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1923_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – číslice v kruhu (5000–75 000 M)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0272/"
           }
         ]
       },
@@ -1078,7 +1186,7 @@
         "catalog": "Mi. 934",
         "box": [0.115, 0.614, 0.284, 0.718],
         "description": "Společné vydání Spojenecké kontrolní rady pro americkou, britskou a sovětskou okupační zónu (\"Ziffernserie\") s nápisem DEUTSCHE POST. Razítkovaný kus.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Ausgaben des Alliierten Kontrollrats",
@@ -1087,6 +1195,10 @@
           {
             "title": "Primus, Kontrollrat Ziffernserie",
             "url": "https://www.primus-muenzen.com/Briefmarken-International/Alliierte-Besatzung/Kontrollrat"
+          },
+          {
+            "title": "StampWorld, spojenecká okupace 1946 – číslice 24 Pf–1 RM",
+            "url": "https://www.stampworld.com/en/stamps/Joint-allied-occupation-zone/Postage-stamps/g0015/"
           }
         ]
       },
@@ -1097,11 +1209,19 @@
         "catalog": "Mi. 163/182",
         "box": [0.128, 0.719, 0.309, 0.822],
         "description": "Výplatní série \"Ziffern im Rechteck\"; tisk na papíře s průsvitkou \"Rauten\" (Mi. 163) nebo \"Waffeln\" (Mi. 182), rozlišit lze jen podle průsvitky.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld; průsvitka Rauten i Waffeln stejně), razítkovaná 0,55 USD (Mi. 163) až 6,57 USD (Mi. 182)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1921 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1921_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1921 – číslice v obdélníku (průsvitka 1)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0156/"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – totéž s průsvitkou 2",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0175/"
           }
         ]
       },
@@ -1112,7 +1232,7 @@
         "catalog": "Mi. 338",
         "box": [0.405, 0.71, 0.577, 0.816],
         "description": "Nejnižší hodnota rentenmarkové série z prosince 1923. Denní razítko s koncovkou \"…ENBURG\".",
-        "price": "razítkovaná celá série Mi. 338–343 má katalogovou hodnotu (Michel) kolem 4,20 €, jednotlivý kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 338–343 razítkovaná 3,54 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -1121,6 +1241,10 @@
           {
             "title": "Primus Münzen, Deutsches Reich 1923 (Mi. 268/273, 338/343)",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – rentenpfennig",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0336/"
           }
         ]
       },
@@ -1131,11 +1255,27 @@
         "catalog": "Mi. 799",
         "box": [0.133, 0.821, 0.353, 0.954],
         "description": "Velkoformátová marková hodnota výplatní série s portrétem Hitlera, ocelotisk. Razítko \"REICHENB…\" (pravděpodobně Reichenberg – Liberec).",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 1–2 USD (Delcampe: razítkovaná Mi. 799 A za 1,08–1,14 USD při Michel 8 €; HipStamp 1,40–4,50 USD), katalog StampWorld 5,47–6,57 USD (zoubkování 14 / 12½)",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1942 der Deutschen Reichspost",
             "url": "https://wikipedia.daechler.net/content/wikipedia_de_all_nopic_2026-01/Briefmarken-Jahrgang_1942_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1942 – Adolf Hitler, markové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0802/"
+          },
+          {
+            "title": "HipStamp – nabídky Hitler 1 RM (Scott 524/524a), razítkované",
+            "url": "https://www.hipstamp.com/search?keywords=Germany%20524%20used%20Hitler"
+          },
+          {
+            "title": "Delcampe, Deutsches Reich 799 A gestempelt, Michel 8 € (1,14 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/germany/1933-1945-third-reich/used-stamps/deutsches-reich-799-a-gestempelt-mi-8-2520502037.html"
+          },
+          {
+            "title": "Delcampe, Deutsches Reich 799 A gestempelt, breite Zähnung (1,08 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/germany/1933-1945-third-reich/used-stamps/deutsches-reich-799-a-gestempelt-breite-zahnung-2521741019.html"
           }
         ]
       }
@@ -1404,7 +1544,7 @@
         "catalog": "Mi. 139",
         "box": [0.1, 0.318, 0.349, 0.429],
         "description": "Jubilejní výplatní série k 60. výročí vlády Františka Josefa I., navrhl Koloman Moser, rytina Ferdinand Schirnböck (jména jsou drobně pod obrazem). Nízké hodnoty ukazují panovníky habsburského rodu, zde Karla VI.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (křídový papír 1908), obyčejný papír 1913 0,82 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
@@ -1413,6 +1553,14 @@
           {
             "title": "Post.at, Freimarken 1908",
             "url": "https://www.post.at/p/z/sondermarke-maerz-freimarken1908"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
+          },
+          {
+            "title": "StampWorld, Rakousko 1913 – jubilejní série na obyčejném papíru, 1–10 h",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0189/"
           }
         ]
       },
@@ -1423,7 +1571,7 @@
         "catalog": "Mi. 140",
         "box": [0.334, 0.318, 0.582, 0.425],
         "description": "Jubilejní série 1908 podle návrhu Kolomana Mosera, portrét císařovny Marie Terezie s nápisem MARIA THERESIA.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (křídový papír 1908), obyčejný papír 1913 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
@@ -1432,6 +1580,14 @@
           {
             "title": "Leopold Museum, Moserův návrh 2 h Marie Terezie",
             "url": "https://onlinecollection.leopoldmuseum.org/objekt/9228-originalentwurf-fur-die-osterreichische-jubilaums-briefmarke-kaiserin-maria-theresia-2-heller"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
+          },
+          {
+            "title": "StampWorld, Rakousko 1913 – jubilejní série na obyčejném papíru, 1–10 h",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0189/"
           }
         ]
       },
@@ -1442,7 +1598,7 @@
         "catalog": "Mi. 141",
         "box": [0.571, 0.318, 0.82, 0.427],
         "description": "Jubilejní série 1908, portrét císaře Josefa II. (nápis JOSEPHUS II). Kus je pěkně zachovalý, razítko jen v rohu.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
@@ -1451,6 +1607,10 @@
           {
             "title": "Leopold Museum, Moserův návrh 3 h Josef II.",
             "url": "https://onlinecollection.leopoldmuseum.org/objekt/9230-originalentwurf-fur-die-osterreichische-jubilaums-briefmarke-kaiser-joseph-ii-3-heller"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
           }
         ]
       },
@@ -1461,11 +1621,15 @@
         "catalog": "Mi. 142",
         "box": [0.096, 0.422, 0.345, 0.534],
         "description": "Jubilejní série 1908, portrét Františka Josefa I. s letopočtem 1908 v rámu. Nejběžnější hodnota série.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
             "url": "https://www.austrianstamps.co.uk/ahemp/1908/index.html"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
           }
         ]
       },
@@ -1476,11 +1640,15 @@
         "catalog": "Mi. 144",
         "box": [0.329, 0.422, 0.578, 0.533],
         "description": "Jubilejní série 1908, dopisní sazba. Na stránce jsou 2 kusy v odlišném odstínu (světlejší a tmavší karmínová), oba razítkované.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
             "url": "https://www.austrianstamps.co.uk/ahemp/1908/index.html"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
           }
         ]
       },
@@ -1491,7 +1659,7 @@
         "catalog": "Mi. 164",
         "box": [0.105, 0.525, 0.358, 0.665],
         "description": "Příležitostná série k 80. narozeninám císaře: kresba z roku 1908 doplněná letopočty 1830 nahoře a 1910 dole. Vyšla v malém nákladu a celá razítkovaná série je ceněná, nízké hodnoty jsou ale levné.",
-        "price": "cena jednotlivé hodnoty nedohledána; celá razítkovaná série 161–177 nabízena za 450 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Briefmarken-Versand-Welt, Österreich 1910 Mi. 161/77",
@@ -1500,6 +1668,10 @@
           {
             "title": "Austrian Stamps (Tony Clayton), vydání 1908",
             "url": "https://www.austrianstamps.co.uk/ahemp/1908/index.html"
+          },
+          {
+            "title": "StampWorld, Rakousko 1910 – 80. narozeniny Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0172/"
           }
         ]
       },
@@ -1510,11 +1682,15 @@
         "catalog": "Mi. 221",
         "box": [0.105, 0.657, 0.354, 0.772],
         "description": "Výplatní série s portrétem posledního rakouského císaře Karla I. v uniformě, navrhl Alfred Cossmann, vydána 10. května 1917.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná i nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Post.at, Freimarken 1917/18",
             "url": "https://www.post.at/p/z/sondermarke-maerz-freimarken-1917"
+          },
+          {
+            "title": "StampWorld, Rakousko 1917 – císař Karel I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0233/"
           }
         ]
       },
@@ -1525,11 +1701,15 @@
         "catalog": "Mi. 222",
         "box": [0.334, 0.655, 0.6, 0.772],
         "description": "Stejná série jako 15 haléřů. Od září 1918 se dvacetihaléřová hodnota tiskla v tmavší opálově zelené; tento kus je pravděpodobně původní zelený odstín z roku 1917.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD, nepoužitá žlutozelená 0,82 USD (StampWorld)",
         "sources": [
           {
             "title": "Post.at, Freimarken 1917/18",
             "url": "https://www.post.at/p/z/sondermarke-maerz-freimarken-1917"
+          },
+          {
+            "title": "StampWorld, Rakousko 1917 – císař Karel I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0233/"
           }
         ]
       },
@@ -1540,11 +1720,15 @@
         "catalog": "Mi. 47",
         "box": [0.106, 0.875, 0.316, 0.97],
         "description": "Série \"Krone/Adler\" Německé říše s orlicí v kruhu a nápisem REICHSPOST, platná do roku 1902. Deset feniků bylo porto za dálkový dopis. Kus s kruhovým razítkem.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,82 USD (StampWorld, běžný karmínový odstín), vzácnější odstíny 2,74–5,47 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1889 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1889_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1889–1900 – koruna a orlice (Krone/Adler)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0045/"
           }
         ]
       }
@@ -1614,7 +1798,7 @@
         "year": "1928–1929",
         "box": [0.16, 0.795, 0.497, 0.986],
         "description": "Série s portrétem dětského krále Michala I. (vládl poprvé 1927–1930 pod regentskou radou), hlubotisk. Razítko s nápisem CERN…, pravděpodobně Cernăuți (dnes Černivci na Ukrajině).",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "StampWorld, Rumunsko 1920–1929",
@@ -1623,6 +1807,10 @@
           {
             "title": "mojeznamky.blogspot.com, Rumunsko",
             "url": "http://mojeznamky.blogspot.com/2014/07/rom-rumunsko.html"
+          },
+          {
+            "title": "StampWorld, Rumunsko 1928 – král Michal",
+            "url": "https://www.stampworld.com/en/stamps/Romania/Postage-stamps/g0328/"
           }
         ]
       }
@@ -1714,11 +1902,15 @@
         "year": "1931–1932",
         "box": [0.153, 0.528, 0.558, 0.877],
         "description": "Známka Druhé republiky (nápis REPUBLICA ESPAÑOLA) ze série osobností, portrét zakladatele španělské socialistické strany Pabla Iglesiase, tisk Fábrica Nacional de Moneda y Timbre. Za občanské války se stejná známka lepila i na kartonové \"známkové mince\" jako nouzové platidlo.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Numista, 30 céntimos Pablo Iglesias (známková mince)",
             "url": "https://en.numista.com/451406"
+          },
+          {
+            "title": "StampWorld, Španělsko 1931–1932 – osobnosti",
+            "url": "https://www.stampworld.com/en/stamps/Spain/Postage-stamps/g0605/"
           }
         ]
       }
@@ -1733,7 +1925,7 @@
         "year": "1925",
         "box": [0.125, 0.254, 0.37, 0.732],
         "description": "Výplatní série s portrétem krále Gustava V. hledícího vlevo, rytina. Kus z kotoučku pro automaty – perforovaný jen svisle po stranách, horní a dolní okraj je rovný. Razítkovaná.",
-        "price": "razítkovaná v řádu korun, běžná známka (vytištěno přes 300 milionů kusů)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Colnect, Švédsko – Gustav V (1921–36)",
@@ -1742,16 +1934,20 @@
           {
             "title": "World Stamps Project, typy švédských známek",
             "url": "https://worldstampsproject.org/sweden-postage-stamp-varieties-pre-1945/"
+          },
+          {
+            "title": "StampWorld, Švédsko 1925 – Gustav V.",
+            "url": "https://www.stampworld.com/en/stamps/Sweden/Postage-stamps/g0191/"
           }
         ]
       },
       {
         "name": "Gustav V. z profilu, 30 öre modrá",
         "country": "Švédsko",
-        "year": "1925",
+        "year": "1922",
         "box": [0.615, 0.307, 0.858, 0.776],
-        "description": "Stejná série; 30 öre byla sazba pro zahraniční dopis, proto modrá barva podle pravidel Světové poštovní unie. Rovněž kotoučková známka zoubkovaná jen ze dvou stran.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Stejná série (modrá 30 öre vyšla už v roce 1922, v roce 1925 byla 30 öre hnědá); 30 öre byla sazba pro zahraniční dopis, proto modrá barva podle pravidel Světové poštovní unie. Rovněž kotoučková známka zoubkovaná jen ze dvou stran.",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Colnect, Švédsko – Gustav V (1921–36)",
@@ -1760,6 +1956,10 @@
           {
             "title": "World Stamps Project, typy švédských známek",
             "url": "https://worldstampsproject.org/sweden-postage-stamp-varieties-pre-1945/"
+          },
+          {
+            "title": "StampWorld, Švédsko 1922 – Gustav V.",
+            "url": "https://www.stampworld.com/en/stamps/Sweden/Postage-stamps/g0152/"
           }
         ]
       }
@@ -1811,7 +2011,7 @@
         "year": "1915–1922",
         "box": [0.056, 0.231, 0.296, 0.357],
         "description": "Výplatní známka z emise 15. 10. 1915 (tisk Waterlow v Londýně, později Malines), COB 140. Přes levou část je černé velké \"T\" – pravděpodobně doplatní (taxovací) použití, které bylo u hodnot 5, 10 a 20 c povoleno od roku 1919.",
-        "price": "razítkovaná bez \"T\" kolem 0,20–0,50 €; s pravým \"T\" cena nedohledána",
+        "price": "razítkovaná s doplatním \"T\" kolem 0,27 USD, nepoužitá 0,55 USD (StampWorld, doplatní známky 1919); bez \"T\" také 0,27 USD",
         "sources": [
           {
             "title": "Klaseboer, Belgium 1915 onwards",
@@ -1820,6 +2020,14 @@
           {
             "title": "Big Blue 1840-1940, Belgium 1915–1922 King Albert I",
             "url": "http://bigblue1840-1940.blogspot.com/2018/06/belgium-1915-1922-king-albert-i-issue.html"
+          },
+          {
+            "title": "StampWorld, Belgie doplatní 1919 – známky s přetiskem T",
+            "url": "https://www.stampworld.com/en/stamps/Belgium/Postage-due%20stamps/g0017/"
+          },
+          {
+            "title": "StampWorld, Belgie 1915 – Albert I.",
+            "url": "https://www.stampworld.com/en/stamps/Belgium/Postage-stamps/g0113/"
           }
         ]
       },
@@ -2391,7 +2599,7 @@
         "catalog": "Mi. 385",
         "box": [0.079, 0.268, 0.212, 0.362],
         "description": "Výplatní série \"Köpfe berühmter Deutscher\" (hlavy slavných Němců). Odstíny se katalogizují jako Mi. 385 a 386.",
-        "price": "razítkovaná celá série Mi. 385–397 kolem 6,50 €, jednotlivé běžné hodnoty kolem 0,15–0,50 € (orientačně)",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Briefmarken Danner, Deutsches Reich 1926–1927",
@@ -2400,6 +2608,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1926 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1926_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1926 – slavní Němci",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0384/"
           }
         ]
       },
@@ -2410,7 +2622,7 @@
         "catalog": "Mi. 387",
         "box": [0.199, 0.263, 0.336, 0.362],
         "description": "Série hlav slavných Němců, hodnota pro tiskoviny. Odstíny Mi. 387 a 388.",
-        "price": "razítkovaná celá série Mi. 385–397 kolem 6,50 €, jednotlivé běžné hodnoty kolem 0,15–0,50 € (orientačně)",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Briefmarken Danner, Deutsches Reich 1926–1927",
@@ -2419,6 +2631,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1926 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1926_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1926 – slavní Němci",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0384/"
           }
         ]
       },
@@ -2467,7 +2683,7 @@
         "catalog": "Mi. 394",
         "box": [0.696, 0.257, 0.827, 0.354],
         "description": "Spisovatel Gotthold Ephraim Lessing. Razítko Dresden.",
-        "price": "razítkovaná celá série Mi. 385–397 kolem 6,50 €, jednotlivé běžné hodnoty kolem 0,15–0,50 € (orientačně)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Briefmarken Danner, Deutsches Reich 1926–1927",
@@ -2476,6 +2692,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1926 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1926_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1926 – slavní Němci",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0384/"
           }
         ]
       },
@@ -2486,7 +2706,7 @@
         "catalog": "Mi. 395",
         "box": [0.83, 0.258, 0.952, 0.352],
         "description": "Filozof a matematik Gottfried Wilhelm Leibniz. Kruhové razítko přes pravou část.",
-        "price": "razítkovaná celá série Mi. 385–397 kolem 6,50 €, jednotlivé běžné hodnoty kolem 0,15–0,50 € (orientačně)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Briefmarken Danner, Deutsches Reich 1926–1927",
@@ -2495,6 +2715,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1926 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1926_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1926 – slavní Němci",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0384/"
           }
         ]
       },
@@ -2505,7 +2729,7 @@
         "catalog": "Mi. 782",
         "box": [0.215, 0.363, 0.345, 0.462],
         "description": "Výplatní série s portrétem Hitlera, rytina podle návrhu Hanse Ruoffa. Kruhové razítko.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2514,6 +2738,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2524,7 +2752,7 @@
         "catalog": "Mi. 785",
         "box": [0.343, 0.361, 0.472, 0.462],
         "description": "Hitlerova výplatní série z roku 1941, hodnota pro pohlednici. Kruhové razítko.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2533,6 +2761,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2543,7 +2775,7 @@
         "catalog": "Mi. 787",
         "box": [0.468, 0.358, 0.597, 0.457],
         "description": "Hitlerova výplatní série z roku 1941. Razítko přes obličej.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2552,6 +2784,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2562,7 +2798,7 @@
         "catalog": "Mi. 788",
         "box": [0.592, 0.357, 0.722, 0.458],
         "description": "Hitlerova výplatní série, hodnota pro dopis. Slabé razítko.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2571,6 +2807,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2581,7 +2821,7 @@
         "catalog": "Mi. 791",
         "box": [0.714, 0.354, 0.847, 0.456],
         "description": "Hitlerova výplatní série z roku 1941. Kus vypadá jako nepoužitý.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2590,6 +2830,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2657,7 +2901,7 @@
         "catalog": "Mi. 436",
         "box": [0.474, 0.458, 0.605, 0.558],
         "description": "Doplňková hodnota série z roku 1930 v šedé barvě. Razítko Sankt Georgen.",
-        "price": "razítkovaná celá řada 21 hodnot (Mi. 410–422, 435–437, 444–445, 454, 465–466) nabízena za 6,90 €, kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "PicClick, Reichspräsidenten Mi. 410–422, 435–437, 444–445, 454, 465–466",
@@ -2666,6 +2910,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1930 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1930_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1930 – Friedrich Ebert v nových barvách",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0431/"
           }
         ]
       },
@@ -2695,7 +2943,7 @@
         "catalog": "Mi. 454",
         "box": [0.107, 0.556, 0.24, 0.653],
         "description": "Doplňková hodnota série z roku 1931. Na stránce jsou 2 kusy, jeden se strojovým vlnovkovým razítkem, druhý s razítkem Leipzig.",
-        "price": "razítkovaná celá řada 21 hodnot nabízena za 6,90 €, kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "PicClick, Reichspräsidenten Mi. 410–422, 435–437, 444–445, 454, 465–466",
@@ -2704,6 +2952,10 @@
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1931 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1931_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1931 – Hindenburg 4 Pf",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0447/"
           }
         ]
       },
@@ -2869,7 +3121,7 @@
         "catalog": "Mi. 794",
         "box": [0.131, 0.848, 0.272, 0.96],
         "description": "Hitlerova výplatní série z roku 1941. Slabé razítko.",
-        "price": "razítkovaná v řádu desetin eura (orientačně)",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie, Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -2878,6 +3130,10 @@
           {
             "title": "Phila Versand, Hitler 1941 Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -2888,7 +3144,7 @@
         "catalog": "Mi. 338",
         "box": [0.77, 0.833, 0.903, 0.935],
         "description": "První výplatní známky v rentenfenicích po skončení hyperinflace (prosinec 1923). Kruhové razítko.",
-        "price": "razítkovaná celá série Mi. 338–343 má katalogovou hodnotu (Michel) kolem 4,20 €, jednotlivý kus v řádu desítek centů",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 338–343 razítkovaná 3,54 USD",
         "sources": [
           {
             "title": "Wikipedie, Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
@@ -2897,6 +3153,10 @@
           {
             "title": "Primus, Deutsches Reich Mi. 268–273",
             "url": "https://www.primus-muenzen.com/Deutsches-Reich-Mi.Nr.-268/273-gestempelt-1553.063"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – rentenfeniky",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0336/"
           }
         ]
       }
@@ -3182,7 +3442,7 @@
         "catalog": "Mi. 186",
         "box": [0.394, 0.469, 0.648, 0.627],
         "description": "Výplatní série 1916 s rakouskou císařskou korunou podle návrhu Rudolfa Junka. Slabé razítko vpravo dole.",
-        "price": "razítkovaná v řádu desítek centů; celá razítkovaná série Mi. 185–199 kolem 3 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série 3 h – 1 K razítkovaná 6,53 USD",
         "sources": [
           {
             "title": "Primus, Rakousko Mi. 185–199 razítkovaná",
@@ -3191,6 +3451,10 @@
           {
             "title": "Stamps of the World, Austria 1916 Imperial Crown",
             "url": "https://www.stampsoftheworld.co.uk/wiki/Austria-Empire_1916_Definitives_-_Imperial_Crown"
+          },
+          {
+            "title": "StampWorld, Rakousko 1916 – císařská koruna, František Josef I., znak",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0207/"
           }
         ]
       },
@@ -3201,7 +3465,7 @@
         "catalog": "Mi. 188",
         "box": [0.645, 0.467, 0.898, 0.624],
         "description": "Výplatní série 1916 s císařskou korunou. Kus vypadá jako nepoužitý.",
-        "price": "razítkovaná v řádu desítek centů; celá razítkovaná série Mi. 185–199 kolem 3 €",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Primus, Rakousko Mi. 185–199 razítkovaná",
@@ -3210,6 +3474,10 @@
           {
             "title": "Stamps of the World, Austria 1916 Imperial Crown",
             "url": "https://www.stampsoftheworld.co.uk/wiki/Austria-Empire_1916_Definitives_-_Imperial_Crown"
+          },
+          {
+            "title": "StampWorld, Rakousko 1916 – císařská koruna, František Josef I., znak",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0207/"
           }
         ]
       },
@@ -3220,7 +3488,7 @@
         "catalog": "Mi. 197",
         "box": [0.13, 0.623, 0.42, 0.78],
         "description": "Výplatní série 1916 s rakouským státním znakem (Rudolf Junk). Kruhové razítko vlevo.",
-        "price": "razítkovaná v řádu desítek centů; celá razítkovaná série Mi. 185–199 kolem 3 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Primus, Rakousko Mi. 185–199 razítkovaná",
@@ -3229,6 +3497,10 @@
           {
             "title": "Stamps of the World, Austria 1916 Coat of Arms",
             "url": "https://www.stampsoftheworld.co.uk/wiki/Austria-Empire_1916_Coat_of_Arms"
+          },
+          {
+            "title": "StampWorld, Rakousko 1916 – císařská koruna, František Josef I., znak",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0207/"
           }
         ]
       },
@@ -3238,7 +3510,7 @@
         "year": "1916–1918",
         "box": [0.145, 0.776, 0.465, 0.96],
         "description": "Korunová hodnota znakové série, rytina. Tmavé barvy jsou z roku 1916 (Mi. 200), světlejší z let 1917–1918; tento kus je spíše světlejší modrý. Dvojjazyčné kruhové razítko \"NEU… / NOVÝ…\" z českých zemí.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27–0,82 USD (světlejší vydání 1917–1919 podle papíru a rozměru obrazu), vzácnější vláknitý papír s obrazem 25×30 mm 3,28 USD (StampWorld)",
         "sources": [
           {
             "title": "Stamps of the World, Austria 1916 Coat of Arms",
@@ -3251,6 +3523,14 @@
           {
             "title": "Geldmarie, ceny rakouských známek",
             "url": "https://www.geldmarie.at/gold/preise-wertvolle-briefmarken-oesterreich-2010-2019.html"
+          },
+          {
+            "title": "StampWorld, Rakousko 1917 – znak v nových barvách (obraz 25×30 mm)",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0239/"
+          },
+          {
+            "title": "StampWorld, Rakousko 1917–1919 – znak na vláknitém papíře (obraz 25×30 mm)",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0243/"
           }
         ]
       }
@@ -3266,7 +3546,7 @@
         "catalog": "Mi. 456",
         "box": [0.07, 0.086, 0.268, 0.188],
         "description": "Výplatní série 1925 v nové šilinkové měně; motiv telegrafního stožáru před horami. Kus vypadá jako nepoužitý.",
-        "price": "razítkovaná v řádu desítek centů; celá nepoužitá série Mi. 447–467 se prodává zhruba za 30–55 €",
+        "price": "nepoužitá kolem 0,82 USD, razítkovaná 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps, 1925 issues",
@@ -3279,6 +3559,10 @@
           {
             "title": "austrianphilately.com, The Definitive Set of 1925–1927",
             "url": "https://austrianphilately.com/wp-content/uploads/2025/02/The-Definitive-Set-of-1925-1927.pdf"
+          },
+          {
+            "title": "StampWorld, Rakousko 1925 – výplatní série v groších a šilincích",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0469/"
           }
         ]
       },
@@ -3301,18 +3585,23 @@
         ]
       },
       {
-        "name": "Krajina – Dürnstein, šedá",
+        "name": "Krajina – Dürnstein, 20 grošů šedá",
         "country": "Rakousko",
-        "year": "1929",
+        "year": "1930",
         "box": [0.095, 0.264, 0.377, 0.375],
-        "description": "Krajinková série velkého formátu z let 1929–1931 s pohledem na Dürnstein ve Wachau. Hodnotu zakrývá orámované číslo a kruhové razítko.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Krajinková série velkého formátu z let 1929–1931 s pohledem na Dürnstein ve Wachau. Hodnotu zakrývá orámované číslo 60 a kruhové razítko; vedle je vidět číslice 2 z hodnoty, jde tedy o 20 g (Mi. 503).",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, 20 g i 16 g stejně)",
         "sources": [
           {
             "title": "austrianphilately.com, The Large Landscapes Definitive Set of 1929–1931",
             "url": "https://austrianphilately.com/wp-content/uploads/2025/02/The-Large-Landscapes-Definitive-Set-of-1929-1931.pdf"
+          },
+          {
+            "title": "StampWorld, Rakousko 1929 – krajinky, velký formát",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0520/"
           }
-        ]
+        ],
+        "catalog": "Mi. 503"
       },
       {
         "name": "Krajina – Seewiesen, 30 grošů fialová",
@@ -3321,11 +3610,15 @@
         "catalog": "Mi. 506",
         "box": [0.368, 0.261, 0.632, 0.369],
         "description": "Krajinková série velkého formátu, kostel v Seewiesenu ve Štýrsku. Na stránce jsou 2 kusy, jeden s razítkem z 9. 3. 1932, druhý téměř bez razítka.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "austrianphilately.com, The Large Landscapes Definitive Set of 1929–1931",
             "url": "https://austrianphilately.com/wp-content/uploads/2025/02/The-Large-Landscapes-Definitive-Set-of-1929-1931.pdf"
+          },
+          {
+            "title": "StampWorld, Rakousko 1929 – krajinky, velký formát",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0520/"
           }
         ]
       },
@@ -3355,7 +3648,7 @@
         "catalog": "Mi. 447",
         "box": [0.105, 0.471, 0.3, 0.575],
         "description": "Číslicová série 1925 podle Ferdinanda Retzla. Kruhové razítko vlevo.",
-        "price": "razítkovaná v řádu desítek centů; celá nepoužitá série Mi. 447–467 se prodává zhruba za 30–55 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 447–467 razítkovaná 25,38 USD",
         "sources": [
           {
             "title": "Austrian Stamps, 1925 issues",
@@ -3364,6 +3657,10 @@
           {
             "title": "Catawiki, Rakousko 1925 kompletní série ANK 447–467",
             "url": "https://www.catawiki.com/en/l/106121910-austria-1925-austria-1925-complete-series-various-subjects-in-shillings-and-groschen-mnh-ank-447-467"
+          },
+          {
+            "title": "StampWorld, Rakousko 1925 – výplatní série v groších a šilincích",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0469/"
           }
         ]
       },
@@ -3374,7 +3671,7 @@
         "catalog": "Mi. 448",
         "box": [0.29, 0.471, 0.475, 0.575],
         "description": "Číslicová série 1925. Kruhové razítko.",
-        "price": "razítkovaná v řádu desítek centů; celá nepoužitá série Mi. 447–467 se prodává zhruba za 30–55 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 447–467 razítkovaná 25,38 USD",
         "sources": [
           {
             "title": "Austrian Stamps, 1925 issues",
@@ -3383,6 +3680,10 @@
           {
             "title": "Catawiki, Rakousko 1925 kompletní série ANK 447–467",
             "url": "https://www.catawiki.com/en/l/106121910-austria-1925-austria-1925-complete-series-various-subjects-in-shillings-and-groschen-mnh-ank-447-467"
+          },
+          {
+            "title": "StampWorld, Rakousko 1925 – výplatní série v groších a šilincích",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0469/"
           }
         ]
       },
@@ -3393,7 +3694,7 @@
         "catalog": "Mi. 451",
         "box": [0.468, 0.471, 0.655, 0.575],
         "description": "Číslicová série 1925. Razítko \"…BACH\" z 5. 12. 1931.",
-        "price": "razítkovaná v řádu desítek centů; celá nepoužitá série Mi. 447–467 se prodává zhruba za 30–55 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 447–467 razítkovaná 25,38 USD",
         "sources": [
           {
             "title": "Austrian Stamps, 1925 issues",
@@ -3402,6 +3703,10 @@
           {
             "title": "Catawiki, Rakousko 1925 kompletní série ANK 447–467",
             "url": "https://www.catawiki.com/en/l/106121910-austria-1925-austria-1925-complete-series-various-subjects-in-shillings-and-groschen-mnh-ank-447-467"
+          },
+          {
+            "title": "StampWorld, Rakousko 1925 – výplatní série v groších a šilincích",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0469/"
           }
         ]
       },
@@ -3412,7 +3717,7 @@
         "catalog": "Mi. 454",
         "box": [0.655, 0.468, 0.833, 0.571],
         "description": "Číslicová série 1925, hodnota pro pohlednici. Řádkové razítko vpravo.",
-        "price": "razítkovaná v řádu desítek centů; celá nepoužitá série Mi. 447–467 se prodává zhruba za 30–55 €",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); celá série Mi. 447–467 razítkovaná 25,38 USD",
         "sources": [
           {
             "title": "Austrian Stamps, 1925 issues",
@@ -3421,6 +3726,10 @@
           {
             "title": "Catawiki, Rakousko 1925 kompletní série ANK 447–467",
             "url": "https://www.catawiki.com/en/l/106121910-austria-1925-austria-1925-complete-series-various-subjects-in-shillings-and-groschen-mnh-ank-447-467"
+          },
+          {
+            "title": "StampWorld, Rakousko 1925 – výplatní série v groších a šilincích",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0469/"
           }
         ]
       },
@@ -3429,8 +3738,8 @@
         "country": "Rakousko",
         "year": "1919–1920",
         "box": [0.115, 0.571, 0.323, 0.7],
-        "description": "Výplatní série Deutschösterreich podle návrhu Josefa Franze Rennera, klečící postava s mečem a klasy. Kus vypadá jako nepoužitý.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Výplatní série Deutschösterreich podle návrhu Josefa Franze Rennera, klečící muž sázející stromek (alegorie nové republiky). Kus vypadá jako nepoužitý.",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Stamps of the World, Austria 1919–1920",
@@ -3439,6 +3748,10 @@
           {
             "title": "austrianphilately.com, The 1919–1920 Definitive Issue",
             "url": "https://austrianphilately.com/wp-content/uploads/2025/02/The-1919-1920-Definitive-Issue.pdf"
+          },
+          {
+            "title": "StampWorld, Rakousko 1919–1920 – výplatní série J. F. Rennera, zoubkovaná",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0276/"
           }
         ]
       },
@@ -3449,7 +3762,7 @@
         "catalog": "Mi. 378",
         "box": [0.118, 0.696, 0.326, 0.825],
         "description": "Inflační série 1922–1924 s klasem a velkou číslicí podle Wilhelma Dachauera. Razítko Wien.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "austrianphilately.com, The Österreich Inflation Issue of 1922–24",
@@ -3458,6 +3771,10 @@
           {
             "title": "Stamps of the World, Austria 1922 Corn",
             "url": "https://www.stampsoftheworld.co.uk/wiki/Austria_1922_-_Corn"
+          },
+          {
+            "title": "StampWorld, Rakousko 1922–1924 – inflační série (klas, kladivo a kleště)",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0391/"
           }
         ]
       },
@@ -3585,7 +3902,7 @@
         "year": "1924–1925",
         "box": [0.155, 0.079, 0.412, 0.185],
         "description": "První výplatní série SSSR, tzv. zlatá (hodnoty \"золотом\" – ve zlatých kopějkách), s bustou rudoarmějce podle sochaře Ivana Šadra. Existuje v knihtisku i kamenotisku, s různým zoubkováním a s průsvitkou i bez ní; přesné určení vyžaduje měřit zoubkování. Na kusu je okraj razítka.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld, knihtisk 1924 bez průsvitky); s průsvitkou 1925 nebo kamenotisk 1923 0,55 USD",
         "sources": [
           {
             "title": "Wikipedia, Gold Standard issue",
@@ -3594,6 +3911,14 @@
           {
             "title": "StampIdentifier, Soviet Union 1923 First Standard Issue",
             "url": "https://www.stampidentifier.com/encyclopedia/soviet-union-1923-first-standard-issue"
+          },
+          {
+            "title": "StampWorld, SSSR 1924 – výplatní série (knihtisk)",
+            "url": "https://www.stampworld.com/en/stamps/USSR/Postage-stamps/g0023/"
+          },
+          {
+            "title": "StampWorld, SSSR 1925 – výplatní série s průsvitkou",
+            "url": "https://www.stampworld.com/en/stamps/USSR/Postage-stamps/g0052/"
           }
         ]
       },
@@ -3603,7 +3928,7 @@
         "year": "1876",
         "box": [0.295, 0.829, 0.585, 0.936],
         "description": "Výplatní série s portrétem krále Alfonse XII. a nápisem \"COMUNICACIONES\", průsvitka věž, zoubkování 14 (Edifil 175). Kus má utržený pravý horní roh, razítko je jen slabě znatelné.",
-        "price": "běžná známka; nepoužitý kus nabízen kolem 5 €, poškozený razítkovaný výrazně méně",
+        "price": "razítkovaná kolem 0,27 USD, nepoužitá 2,19 USD (StampWorld); tento poškozený kus (utržený roh) méně",
         "sources": [
           {
             "title": "Evert Klaseboer, Spain 'Comunicaciones' 1876–1889",
@@ -3612,6 +3937,10 @@
           {
             "title": "todocoleccion, Alfonso XII (Edifil 154, podobné nabídky)",
             "url": "https://en.todocoleccion.net/stamps-alfonso-XII/espana-1875-escudo-espana-impuesto-guerra-edifil-154-variedad-color-lote-ar~x94590547"
+          },
+          {
+            "title": "StampWorld, Španělsko 1876 – Alfons XII.",
+            "url": "https://www.stampworld.com/en/stamps/Spain/Postage-stamps/g0155/"
           }
         ]
       }
