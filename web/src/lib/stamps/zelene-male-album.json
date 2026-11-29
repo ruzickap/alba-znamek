@@ -361,7 +361,7 @@
         "catalog": "Mi. 798",
         "box": [0.086, 0.087, 0.337, 0.302],
         "description": "Výplatní řada Německé říše s portrétem Adolfa Hitlera (Mi. 781–802), hodnota 80 Pf tištěná hlubotiskem z oceli. Kus s okrouhlým razítkem z roku 1942 (…9. 42).",
-        "price": "razítkovaná v řádu desetin eura; celá nepoužitá řada Mi. 781–802 kolem 8–13 €",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedie (de), Reichskanzler Adolf Hitler (Briefmarkenserie)",
@@ -370,6 +370,10 @@
           {
             "title": "Phila Versand, 1941 Hitler Mi. 781–802",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1933-1945/1941-hitler-issue-michel-no-781-802-never-hinged/p646"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -399,11 +403,19 @@
         "catalog": "Mi. 495/528",
         "box": [0.681, 0.125, 0.902, 0.305],
         "description": "Výplatní řada s portrétem říšského prezidenta Paula von Hindenburga v medailonu. Hodnota 100 Pf vyšla s průsvitkou \"vafle\" (1933, Mi. 495) i \"hákové kříže\" (1934, Mi. 528); rozliší je jen průsvitka. Razítko BERLIN.",
-        "price": "cena nedohledána, běžná známka",
+        "price": "razítkovaná kolem 1,09 USD (průsvitka hákové kříže, Mi. 528), s průsvitkou vafle (Mi. 495) 16,42 USD (StampWorld)",
         "sources": [
           {
             "title": "pvoller.net, Hindenburg Medallions – cross reference",
             "url": "https://pvoller.net/new_stamps/germany/hindenburg.php"
+          },
+          {
+            "title": "StampWorld, Německá říše 1933 – Hindenburg v medailonu, nové hodnoty (průsvitka vafle)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0472/"
+          },
+          {
+            "title": "StampWorld, Německá říše 1933–1936 – Hindenburg v medailonu (průsvitka hákové kříže)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0505/"
           }
         ]
       },
@@ -414,7 +426,7 @@
         "catalog": "Mi. 98",
         "box": [0.059, 0.32, 0.284, 0.505],
         "description": "Válečná doplňková hodnota řady Germania (vydána 28. 7. 1916) pro zvýšené poštovné s říšskou dávkou. Výrazné razítko HAMBURG s datem v lednu 1917 (…1. 17).",
-        "price": "razítkovaná v řádu desetin eura; nepoužitá kolem 3,75 € (Phila Versand)",
+        "price": "razítkovaná kolem 1,09 USD, nepoužitá 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Philaforum, Germania 1916 2½ Pf. Mi. Nr. 98",
@@ -423,6 +435,10 @@
           {
             "title": "Phila Versand, 1916 2½ Pfg. Germania Mi. 98",
             "url": "https://www.phila-versand.de/en/stamps/german-areas/germany-reich-1872-1945/germany-reich-1901-1923/1916-2-1-2-pfg-germania-michel-no-98-x-never-hinged/p436"
+          },
+          {
+            "title": "StampWorld, Německá říše 1916–1918 – Germania, nové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0096/"
           }
         ]
       },
@@ -471,7 +487,7 @@
         "catalog": "Pofis 2165",
         "box": [0.062, 0.731, 0.268, 0.925],
         "description": "Výplatní známka vydaná 28. 10. 1975 po zvolení Husáka prezidentem, návrh J. Herčík (signatura \"J. HERČÍK 1975\"). Na stránce jsou 3 kusy. Sběratelé rozlišují druhy papíru; vzácná papírová odchylka se v aukci prodala za tisíce korun, běžné kusy jsou levné.",
-        "price": "běžná razítkovaná v řádu korun; nepoužitá (2165xb) kolem 5 Kč",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld); série 2165–2166 svěží u Filatelie Pěnkava 6 Kč; vzácné papírové odchylky jsou dražší",
         "sources": [
           {
             "title": "Armedconflicts, Husák Gustáv – známky",
@@ -484,6 +500,14 @@
           {
             "title": "Sběratel.com, diskuse Druhy papíru",
             "url": "https://www.sberatel.com/diskuse/sberatel/druhy-papiru-37385"
+          },
+          {
+            "title": "StampWorld, Československo 1975 – G. Husák",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2280/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       }
@@ -1298,7 +1322,7 @@
         "catalog": "Pofis NV1",
         "box": [0.424, 0.302, 0.678, 0.488],
         "description": "Nezoubkovaná novinová známka 1. vydání (25. 8. 1939) s letící holubicí podle J. Bendy, nápis Böhmen u. Mähren / Čechy a Morava. Kus bez zřetelného razítka.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,50 Kč (katalog Pofis podle příručky F. Beneše), 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Infofila, Protektorát – novinové známky",
@@ -1307,6 +1331,10 @@
           {
             "title": "František Beneš, Protektorát Čechy a Morava 1939–1945 (přehled)",
             "url": "https://www.frantisekbenes.cz/wp-content/uploads/2013/03/PCM_mini-.pdf"
+          },
+          {
+            "title": "StampWorld, Protektorát 1939 – novinové Holubice",
+            "url": "https://www.stampworld.com/en/stamps/Bohemia-and-Moravia/Postage-stamps/g0040/"
           }
         ]
       },

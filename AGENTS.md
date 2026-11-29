@@ -31,6 +31,13 @@ of photographed stamp album pages. No backend: the album list is
   http(s) source URLs). Album summaries are in
   `web/src/lib/summaries.json`. Sources must be real pages - never
   invent URLs.
+- **The first amount in `price` is the value of this copy** in its state
+  (used/unused, condition) - never a set or catalogue price of a fine
+  copy. Album values in `summaries.json` and the order of
+  `highlights.json` add up these first amounts at 1 € ≈ 25 Kč,
+  1 USD ≈ 23 Kč, 1 £ ≈ 29 Kč, 1 CHF ≈ 26 Kč.
+- **Write quotes inside texts as `\"...\"`**, not Czech curly quotes -
+  the `fix-smartquotes` hook turns them into bare `"` and breaks the JSON.
 
 ## Tooling and commands
 

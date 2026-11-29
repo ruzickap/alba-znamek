@@ -3289,7 +3289,7 @@
         "catalog": "Pofis 24",
         "box": [0.015, 0.519, 0.116, 0.611],
         "description": "Známka připravená ještě pro Česko-Slovensko (nápis ČESKO-SLOVENSKO, portrét A. Hlinky) a po vzniku Slovenského státu vydaná s modrým šikmým přetiskem SLOVENSKÝ ŠTÁT. Na stránce jsou tři kusy; katalog rozlišuje varianty podle zoubkování.",
-        "price": "základní varianta nepoužitá i razítkovaná do 50 Kč",
+        "price": "nepoužitá 2–4 Kč (Řz 12 1/2, s nálepkou až svěží), smíšené zoubkování 12 1/2:10 1/2 svěží 500 Kč (katalog Pofis 2014, F. Beneš)",
         "sources": [
           {
             "title": "Znamky.cz, katalog Slovenský stát 1939–1945",
@@ -3298,6 +3298,14 @@
           {
             "title": "Wikipedie, Seznam poštovních známek Československa 1918–1939",
             "url": "https://cs.wikipedia.org/wiki/Seznam_po%C5%A1tovn%C3%ADch_zn%C3%A1mek_%C4%8Ceskoslovenska_1918%E2%80%931939"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – A. Hlinka s přetiskem",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0023/"
           }
         ]
       },
@@ -3308,11 +3316,19 @@
         "catalog": "Pofis 27",
         "box": [0.354, 0.522, 0.452, 0.616],
         "description": "Výplatní série A. Hlinka s nápisem SLOVENSKÁ POŠTA (II. vydání, bez průsvitky). Na stránce jsou čtyři kusy v mírně odlišných odstínech, jeden vložený napříč.",
-        "price": "nepoužitá i razítkovaná do 50 Kč",
+        "price": "nepoužitá 1–2 Kč (Řz 12 1/2, s nálepkou až svěží), razítkovaná 0,50 Kč; vzácná zoubkování 10 1/2 a 12 1/2:10 1/2 svěží 2 400–8 000 Kč (katalog Pofis 2014, F. Beneš)",
         "sources": [
           {
             "title": "Znamky.cz, katalog Slovenský stát 1939–1945",
             "url": "https://www.znamky.cz/slovensky-stat"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – A. Hlinka, Slovenská pošta",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0034/"
           }
         ]
       },
@@ -3322,27 +3338,35 @@
         "year": "1922",
         "catalog": "Mi. 240",
         "box": [0.03, 0.688, 0.125, 0.776],
-        "description": "Inflační výplatní série Arbeiter (dělníci) podle P. Neua – žnec s kosou a rolníci.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační výplatní série Arbeiter (dělníci) podle P. Neua – žnec s kosou a rolníci. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD, razítkovaná 1,64 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – dělníci (žnci), prosincové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0250/"
           }
         ]
       },
       {
-        "name": "Rolníci (Schnitter), 25 marek šedá",
+        "name": "Rolníci (Schnitter), 25 marek olivově hnědá",
         "country": "Německo",
         "year": "1922",
         "catalog": "Mi. 242",
         "box": [0.127, 0.69, 0.221, 0.777],
-        "description": "Stejná inflační série Arbeiter s motivem žnců.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Stejná inflační série Arbeiter s motivem žnců. Nepoužitá; šedý dojem dělá fólie zásobníku.",
+        "price": "nepoužitá kolem 0,27 USD, razítkovaná 1,64 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – dělníci (žnci), prosincové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0250/"
           }
         ]
       },
@@ -3352,12 +3376,16 @@
         "year": "1922",
         "catalog": "Mi. 244",
         "box": [0.233, 0.686, 0.328, 0.772],
-        "description": "Inflační série Arbeiter, motiv žnců s kosou.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační série Arbeiter, motiv žnců s kosou. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD, razítkovaná 1,64 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – dělníci (žnci), prosincové hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0250/"
           }
         ]
       },
@@ -3366,8 +3394,8 @@
         "country": "Německo",
         "year": "1921–1922",
         "box": [0.409, 0.684, 0.51, 0.781],
-        "description": "Inflační série Arbeiter s horníky. Podle průsvitky jde o Mi. 167 (1921, kosočtverce) nebo Mi. 187 (1922, vafle); lepší odstíny 187 b/c jsou dražší.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační série Arbeiter s horníky. Podle průsvitky jde o Mi. 167 (1921, kosočtverce) nebo Mi. 187 (1922, vafle); lepší odstíny 187 b/c jsou dražší. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD (Mi. 187, průsvitka vafle), s průsvitkou kosočtverce Mi. 167 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1921 der Deutschen Reichspost",
@@ -3376,6 +3404,14 @@
           {
             "title": "Phila-Versand, Deutsches Reich 1901–1923 (ceník)",
             "url": "https://www.phila-versand.de/deutsches-reich-1901-1923?page=17"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – číslice a dělníci s průsvitkou vafle",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0175/"
+          },
+          {
+            "title": "StampWorld, Německá říše 1921 – dělníci (průsvitka kosočtverce)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0163/"
           }
         ]
       },
@@ -3384,8 +3420,8 @@
         "country": "Německo",
         "year": "1921–1922",
         "box": [0.511, 0.686, 0.607, 0.772],
-        "description": "Inflační série Arbeiter se žnci. Podle průsvitky Mi. 170 (1921) nebo Mi. 190 (1922); razítkovaná Mi. 190 s atestem je vzácnější.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační série Arbeiter se žnci. Podle průsvitky Mi. 170 (1921) nebo Mi. 190 (1922); razítkovaná Mi. 190 s atestem je vzácnější. Tento kus je nepoužitý.",
+        "price": "nepoužitá kolem 0,27 USD (Mi. 170, průsvitka kosočtverce), s průsvitkou vafle Mi. 190 0,55 USD (StampWorld); razítkované Mi. 190 se zkouškou až 218 USD",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1921 der Deutschen Reichspost",
@@ -3394,6 +3430,14 @@
           {
             "title": "Phila-Versand, Deutsches Reich 1901–1923 (ceník)",
             "url": "https://www.phila-versand.de/deutsches-reich-1901-1923?page=17"
+          },
+          {
+            "title": "StampWorld, Německá říše 1921 – dělníci (průsvitka kosočtverce)",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0163/"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – číslice a dělníci s průsvitkou vafle",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0175/"
           }
         ]
       },
@@ -3404,11 +3448,15 @@
         "catalog": "Mi. 785",
         "box": [0.611, 0.688, 0.71, 0.774],
         "description": "Výplatní série Reichskanzler Adolf Hitler, hodnota pro dopisnici. Jedna z nejrozšířenějších německých známek.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld), nepoužitá stejně",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1941 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1941_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1941–1945 – Adolf Hitler",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0773/"
           }
         ]
       },
@@ -3418,12 +3466,16 @@
         "year": "1923",
         "catalog": "Mi. 331",
         "box": [0.781, 0.694, 0.878, 0.782],
-        "description": "Vrchol hyperinflace na podzim 1923: starší známka série Ziffern im Kreis přetištěná novou hodnotou 1 miliarda marek.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Vrchol hyperinflace na podzim 1923: starší známka série Ziffern im Kreis přetištěná novou hodnotou 1 miliarda marek. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD, bez nálepky 1,09 USD (StampWorld); razítkovaná 43,78 USD, vzácný světle fialový odstín nepoužitý 87,56 USD",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1923_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – přetisk 1 Milliarde na 100 M",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0329/"
           }
         ]
       },
@@ -3433,12 +3485,16 @@
         "year": "1923",
         "catalog": "Mi. 276",
         "box": [0.884, 0.694, 0.982, 0.781],
-        "description": "Inflační výplatní známka Ziffern im Kreis mit Posthorn ze září 1923, nápis 75 TAUSEND MARK.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační výplatní známka Ziffern im Kreis mit Posthorn ze září 1923, nápis 75 TAUSEND MARK. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); razítkovaná 13,13 USD",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1923 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1923_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1923 – číslice v kruhu s poštovní trubkou",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0272/"
           }
         ]
       },
@@ -3449,11 +3505,15 @@
         "catalog": "Mi. 859",
         "box": [0.051, 0.83, 0.182, 0.946],
         "description": "Matka se čtyřmi dětmi, nápis 10 JAHRE WHW 1933–1943.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (s nálepkou), postfrišná 0,82 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1943 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1943_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1943 – 10 let Zimní pomoci",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0852/"
           }
         ]
       },
@@ -3461,14 +3521,18 @@
         "name": "Velká cena Vídně 1943 (Freudenau), 12 + 88 feniků",
         "country": "Německo",
         "year": "1943",
-        "catalog": "Mi. 857",
+        "catalog": "Mi. 858",
         "box": [0.209, 0.824, 0.349, 0.944],
         "description": "Dostihový kůň a věž svatoštěpánského dómu, vydáno k dostihům na vídeňském závodišti Freudenau.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (s nálepkou), postfrišná 1,09 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1943 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1943_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1943 – Velká cena Vídně",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0850/"
           }
         ]
       },
@@ -3478,12 +3542,16 @@
         "year": "1922",
         "catalog": "Mi. 208",
         "box": [0.472, 0.851, 0.569, 0.939],
-        "description": "Inflační série Posthorn, dvoubarevný tisk s podtiskem. Nápis DEUTSCHES REICH obepíná poštovní trubku, dole MARK.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "description": "Inflační série Posthorn, dvoubarevný tisk s podtiskem. Nápis DEUTSCHES REICH obepíná poštovní trubku, dole MARK. Nepoužitá.",
+        "price": "nepoužitá kolem 0,27 USD, razítkovaná 1,09 USD (StampWorld)",
         "sources": [
           {
             "title": "Wikipedia (de), Briefmarken-Jahrgang 1922 der Deutschen Reichspost",
             "url": "https://de.wikipedia.org/wiki/Briefmarken-Jahrgang_1922_der_Deutschen_Reichspost"
+          },
+          {
+            "title": "StampWorld, Německá říše 1922 – dvoubarevná poštovní trubka",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Postage-stamps/g0207/"
           }
         ]
       },
@@ -3535,7 +3603,7 @@
         "catalog": "Pofis 9",
         "box": [0.047, 0.052, 0.165, 0.142],
         "description": "Československá známka se Štefánikovým portrétem, kterou nový stát v březnu 1939 provizorně přetiskl červeným nápisem \"Slovenský štát 1939\". Na stránce jsou 2 kusy, oba razítkované; přetisky se často padělaly.",
-        "price": "razítkovaná v řádu jednotek až nízkých desítek Kč (nabídky na Aukru)",
+        "price": "razítkovaná kolem 1 Kč (katalog Pofis 2014, F. Beneš), 0,27 USD (StampWorld); přetisky se padělaly",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1939",
@@ -3548,6 +3616,14 @@
           {
             "title": "znamky.cz, Přetiskové provizorium Pof. 9, 50 h",
             "url": "https://www.znamky.cz/znamka-slovensky-stat-1939-pretiskove-provizorium-na-csr-znamkach-s-pretiskem-slovensky-stat-pof-9-50h-31867"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – přetisk Slovenský štát 1939",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0001/"
           }
         ]
       },
@@ -3558,7 +3634,7 @@
         "catalog": "Pofis 23",
         "box": [0.308, 0.058, 0.42, 0.15],
         "description": "Známka byla vytištěna ještě pro autonomní Slovensko s nápisem \"ČESKO-SLOVENSKO\"; po vzniku státu ji vydali s červeným přetiskem \"Slovenský štát 1939\". Kus je razítkovaný.",
-        "price": "razítkovaný čtyřblok se prodává kolem 300 Kč, jednotlivý kus orientačně desítky Kč",
+        "price": "razítkovaná kolem 0,55 USD (StampWorld), nepoužitá 0,82 USD; razítkovaný čtyřblok se nabízí kolem 300 Kč",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1939",
@@ -3567,6 +3643,10 @@
           {
             "title": "Sbíram.cz, Slovenský štát – vydání 1939–1945",
             "url": "https://www.sbiram.cz/vydani-1939-1945-2/"
+          },
+          {
+            "title": "StampWorld, Slovensko 1939 – Andrej Hlinka s přetiskem",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0023/"
           }
         ]
       },
@@ -3577,7 +3657,7 @@
         "catalog": "Pofis 38",
         "box": [0.055, 0.182, 0.194, 0.302],
         "description": "Vydána k 10. výročí úmrtí kněze a průkopníka bezdrátové telegrafie Jozefa Murgaše; v pozadí anténní stožáry. Existuje na papíře bez průsvitky (X) i s průsvitkou (Y). Razítkovaná.",
-        "price": "celá dvouhodnotová série (60 h + 1,20 Ks) kolem 26 Kč",
+        "price": "razítkovaná 0,50–1 Kč (s průsvitkou / bez průsvitky, katalog Pofis 2014, F. Beneš), 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1939",
@@ -3586,6 +3666,14 @@
           {
             "title": "Filatelie Československo, J. Murgaš Pof. 38–39",
             "url": "https://www.filatelieceskoslovensko.cz/J-Murgas-d3095.htm"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – J. Murgaš",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0069/"
           }
         ]
       },
@@ -3596,11 +3684,19 @@
         "catalog": "Mi. 67",
         "box": [0.207, 0.207, 0.315, 0.297],
         "description": "Výplatní známka s portrétem prezidenta Jozefa Tisa a státním znakem dvojkříže vlevo dole. Razítkovaná, portrét částečně zakrytý pásem zasunovacího listu.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (katalog Pofis 2014 č. 43, F. Beneš), 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1939",
             "url": "https://www.pvoller.net/new_stamps/ww2/slovakia/1939-slovakia.php"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – J. Tiso",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0046/"
           }
         ]
       },
@@ -3611,11 +3707,19 @@
         "catalog": "Mi. 68",
         "box": [0.316, 0.212, 0.427, 0.299],
         "description": "Druhá hodnota téže výplatní série s portrétem prezidenta Tisa. Razítkovaná.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (katalog Pofis 2014 č. 44, F. Beneš), 0,27–0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1939",
             "url": "https://www.pvoller.net/new_stamps/ww2/slovakia/1939-slovakia.php"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1939 – J. Tiso",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0046/"
           }
         ]
       },
@@ -3626,11 +3730,19 @@
         "catalog": "Mi. 84",
         "box": [0.586, 0.211, 0.712, 0.312],
         "description": "Nejvyšší hodnota série \"Budovy\" z roku 1941 se zámkem Bojnice. Razítkovaná.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (katalog Pofis 2014 č. 55, F. Beneš), 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1941",
             "url": "https://www.pvoller.net/new_stamps/ww2/slovakia/1941-slovakia.php"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1941 – hrady",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0089/"
           }
         ]
       },
@@ -3705,11 +3817,19 @@
         "catalog": "Mi. 97",
         "box": [0.556, 0.358, 0.673, 0.467],
         "description": "Stejná kresba jako série z roku 1939, ale s nápisem \"SLOVENSKO\" místo \"SLOVENSKÁ POŠTA\"; tištěna na papíře s průsvitkou. Razítkovaná.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (katalog Pofis 2014 č. 33, F. Beneš), 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1942",
             "url": "https://www.pvoller.net/new_stamps/ww2/slovakia/1942-slovakia.php"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1942 – A. Hlinka 1,30 Ks",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0105/"
           }
         ]
       },
@@ -3735,7 +3855,7 @@
         "catalog": "Mi. 133",
         "box": [0.02, 0.506, 0.131, 0.606],
         "description": "Ze série osobností (Ľ. Štúr, M. Rázus) vydané v lednu 1944; spisovatel a politik Martin Rázus. Kus je slabě razítkovaný, hodnota je zakrytá pásem listu.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná kolem 0,50 Kč (katalog Pofis 2014 č. 82, F. Beneš), 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1944",
@@ -3744,6 +3864,14 @@
           {
             "title": "znamky.cz, Portréty L. Štúr, M. Rázus Pof. 81",
             "url": "https://www.znamky.cz/znamka-slovensky-stat-1944-portrety-l-stur-m-razus-bez-prusvitky-pof-81-80h-32896"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1944 – Ľ. Štúr a M. Rázus",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0140/"
           }
         ]
       },
@@ -3754,7 +3882,7 @@
         "catalog": "Pofis 83",
         "box": [0.139, 0.511, 0.25, 0.61],
         "description": "Výplatní známka z ledna 1943 pro dopisní sazbu 1,30 Ks. Denní razítko s datem z roku 1943 (11. …).",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "razítkovaná 0,50–1 Kč (s průsvitkou / bez průsvitky, katalog Pofis 2014, F. Beneš), 0,55 USD (StampWorld)",
         "sources": [
           {
             "title": "Paul Voller, Slovakia Stamps of 1943",
@@ -3763,6 +3891,14 @@
           {
             "title": "znamky.cz, Hlinka 1,30 Ks Pof. 83Y",
             "url": "https://www.znamky.cz/znamky-s-deskovym-cislem-slovensky-stat-1943-portrty-l-tr-m-rzus-a-hlinka-s-prsvitkou-1-30-ks-pof-83y-5750"
+          },
+          {
+            "title": "František Beneš, Katalog známek Slovenského státu 1939–1945 (POFIS 2014)",
+            "url": "https://frantisekbenes.napets.com/wp-content/uploads/2014/10/katalog-slovensky-stat-1939-45.pdf"
+          },
+          {
+            "title": "StampWorld, Slovenský štát 1943 – A. Hlinka 1,30 Ks",
+            "url": "https://www.stampworld.com/en/stamps/Slovakia/Postage-stamps/g0119/"
           }
         ]
       },
@@ -3913,11 +4049,15 @@
         "catalog": "SG 691",
         "box": [0.853, 0.825, 0.982, 0.988],
         "description": "Druhá hodnota zdravotní série 1947, na výšku. Nepoužitá.",
-        "price": "nepoužitá v řádu desetin libry; celá série SG 690/691 je levná",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Commonwealth Stamps, NZ Health Stamps 1947 set SG 690/1",
             "url": "https://commonwealthstamps.com/new-zealand-health-1947-eros-set-fine-mint-196-p.asp"
+          },
+          {
+            "title": "StampWorld, Nový Zéland 1947 – zdravotní známky",
+            "url": "https://www.stampworld.com/en/stamps/New-Zealand/Postage-stamps/g0315/"
           }
         ]
       }
@@ -4512,7 +4652,7 @@
         "catalog": "Pofis L80",
         "box": [0.006, 0.293, 0.142, 0.444],
         "description": "Letecká série vydaná 23. 6. 1976 jako propagace světové výstavy PRAGA 1978; letadlo nad panoramatem Prahy a logo výstavy. Na stránce jsou 2 kusy, nepoužité.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
@@ -4521,6 +4661,14 @@
           {
             "title": "thephilately.com, Czechoslovakia 1976 Mi 2324-2329 Prague",
             "url": "https://thephilately.com/product/czechoslovakia-1976-prague"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -4531,11 +4679,19 @@
         "catalog": "Pofis L81",
         "box": [0.226, 0.293, 0.371, 0.444],
         "description": "Stejná letecká série s pražskou architekturou. Nepoužitá.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
             "url": "https://www.znamky.cz/en/set-czechoslovakia-1976-airmail-praga-78-international-stamp-exhibition-prague-architecture-60h-6kc-mi-2324-2329-5982"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -4546,11 +4702,19 @@
         "catalog": "Pofis L82",
         "box": [0.369, 0.293, 0.521, 0.444],
         "description": "Stejná letecká série; Prašná brána. Nepoužitá.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
             "url": "https://www.znamky.cz/en/set-czechoslovakia-1976-airmail-praga-78-international-stamp-exhibition-prague-architecture-60h-6kc-mi-2324-2329-5982"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -4561,11 +4725,19 @@
         "catalog": "Pofis L83",
         "box": [0.521, 0.293, 0.667, 0.444],
         "description": "Stejná letecká série; Staroměstská mostecká věž a Karlův most. Nepoužitá.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,27 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
             "url": "https://www.znamky.cz/en/set-czechoslovakia-1976-airmail-praga-78-international-stamp-exhibition-prague-architecture-60h-6kc-mi-2324-2329-5982"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -4576,11 +4748,19 @@
         "catalog": "Pofis L84",
         "box": [0.667, 0.293, 0.816, 0.444],
         "description": "Stejná letecká série; Staroměstské náměstí s Týnským chrámem. Nepoužitá.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 0,82 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
             "url": "https://www.znamky.cz/en/set-czechoslovakia-1976-airmail-praga-78-international-stamp-exhibition-prague-architecture-60h-6kc-mi-2324-2329-5982"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -4591,11 +4771,19 @@
         "catalog": "Pofis L85",
         "box": [0.816, 0.293, 0.968, 0.444],
         "description": "Nejvyšší hodnota letecké série; Pražský hrad s katedrálou sv. Víta. Nepoužitá.",
-        "price": "cena nedohledána, běžná známka v řádu korun",
+        "price": "nepoužitá kolem 2,19 USD (StampWorld); celá série L80–L85 svěží u Filatelie Pěnkava 35 Kč",
         "sources": [
           {
             "title": "znamky.cz, Letecké PRAGA 78 – pražská architektura, Pofis L80–L85",
             "url": "https://www.znamky.cz/en/set-czechoslovakia-1976-airmail-praga-78-international-stamp-exhibition-prague-architecture-60h-6kc-mi-2324-2329-5982"
+          },
+          {
+            "title": "StampWorld, Československo 1976 – letecké PRAGA 78",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g2321/"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1975–1977",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1975-1977/?sort=&perpage=300&display=table"
           }
         ]
       },
@@ -6151,7 +6339,7 @@
         "catalog": "Pofis L72",
         "box": [0.053, 0.185, 0.396, 0.266],
         "description": "Letecká známka k přistání Apolla 11 na Měsíci 21. 7. 1969 (nápis 1969 Člověk na Měsíci). Kus má připojený kupon s Měsícem a textem Apollo 11 21. 7. 1969; dolní část zakrývá pruh zásobníku.",
-        "price": "série L72–L73 s kupony nepoužitá kolem 55 Kč (prodejní cena)",
+        "price": "nepoužitá s kupónem kolem 15–27 Kč (podíl ze série L72–L73 s kupóny dole svěží za 55 Kč u Filatelie Pěnkava); bez kupónu 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Filatelie Pěnkava, 1969 KD L72-73 První lidé na Měsíci",
@@ -6160,6 +6348,14 @@
           {
             "title": "Znamky.cz, FDC 1969 první lidé na Měsíci, Pof. L72-L73",
             "url": "https://www.znamky.cz/fdc-sr-1969-prvni-lide-na-mesici-60h-3kc-pof-l72-l73-12987"
+          },
+          {
+            "title": "Filatelie Pěnkava, katalog ČSR II 1969–1971",
+            "url": "https://www.filateliepenkava.cz/katalog/csr-II/znamky-1969-1971/?sort=&perpage=300&display=table"
+          },
+          {
+            "title": "StampWorld, Československo 1969 – letecké Člověk na Měsíci",
+            "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage-stamps/g1885/"
           }
         ]
       },
@@ -6914,11 +7110,23 @@
         "catalog": "Mi. 392",
         "box": [0.077, 0.048, 0.233, 0.128],
         "description": "Výplatní známka s budovou Ústředního telegrafu, nápis rusky a v esperantu (Centra Telegrafo Moskvo). Na stránce je kolem 46 razítkovaných kusů v páscích po 3–5 kusech, dvojicích i jednotlivě, některé s fialovými čarami inkoustovou tužkou; existuje několik variant zoubkování (Mi. 392A–D), které tu nejsou určené.",
-        "price": "cena podle zoubkování a stavu; varianta s hřebenovým zoubkováním 12 × 12¼ (Mi. 392D) u prodejce za 9 USD, běžné razítkované kusy levnější",
+        "price": "razítkovaná kolem 1,50 USD za kus (nabídky na Delcampe 1,20–4,10 USD), vzácnější varianty zoubkování 9–11 USD (Russian Philately, Delcampe); kusy s čarami inkoustovou tužkou méně",
         "sources": [
           {
             "title": "Russian Philately, 1932 Central Telegraph Building in Moscow",
             "url": "https://russianphilately.com/shop/1932-central-telegraph-building-in-moscow"
+          },
+          {
+            "title": "Delcampe, Sowjetunion Mi 392A gestempelt",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/sowjetunion-mi-392a-o-1098363807.html"
+          },
+          {
+            "title": "Delcampe, Telegraph office USSR 1930 used Mi. 392",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/telegraph-office-russia-ussr-sowjetunion-1930-used-mi-392-422537672.html"
+          },
+          {
+            "title": "Raritan Stamps, ceník Rusko a SSSR do 1940 (Scott 469)",
+            "url": "https://www.raritanstamps.com/PriceLists/Russia40.htm"
           }
         ]
       }
@@ -6934,7 +7142,7 @@
         "catalog": "Mi. 392",
         "box": [0.03, 0.05, 0.2, 0.135],
         "description": "Nejvyšší hodnota třetí výplatní série SSSR, hlubotisk podle návrhu V. Korzuna, nápisy rusky a esperantem. Existuje s různým zoubkováním (10, 10½, 12½) a průsvitkami, které se podle fotografie rozlišit nedají. Jednotlivých razítkovaných kusů je na stránce asi 15, tento má fialové rukopisné znehodnocení.",
-        "price": "StampWorld uvádí razítkovanou kolem 55 USD za kus (katalogová cena, skutečné prodejní ceny běžných typů bývají výrazně nižší; záleží na zoubkování a průsvitce)",
+        "price": "razítkovaná kolem 2,64–3,75 € (nabídky na Delcampe, běžné typy), průsvitka \"čtverce\" Mi. 392 A Z 10,19 €; StampWorld uvádí 54,72 USD; tento kus s rukopisným znehodnocením méně",
         "sources": [
           {
             "title": "Wikipedie (ru), Třetí výplatní série SSSR",
@@ -6943,6 +7151,22 @@
           {
             "title": "StampWorld, USSR 1930–1939",
             "url": "https://www.stampworld.com/en/stamps/USSR/Postage%20stamps/1930-1939"
+          },
+          {
+            "title": "StampWorld, SSSR 1930–1932 – třetí výplatní série, vysoké hodnoty",
+            "url": "https://www.stampworld.com/en/stamps/USSR/Postage-stamps/g0174/"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Sc 436) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/russia-sc-436-used-1930-1r-telegraph-office-2473623764.html"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Mi. 392) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/telegraph-office-russia-ussr-sowjetunion-1930-used-mi-392-422537672.html"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Mi. 392 A Z) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/sowjetunion-392a-z-gezahnt-10-1-2-gestempelt-1930-bauwerke-10796975-2392557972.html"
           }
         ]
       },
@@ -6953,11 +7177,23 @@
         "catalog": "Mi. 392",
         "box": [0.568, 0.364, 0.928, 0.596],
         "description": "Razítkovaný celek pěti známek (dvojice nad trojicí), vložený do zásobníku bokem. Několik kruhových denních razítek přes známky.",
-        "price": "cena nedohledána; celky jsou hledanější než jednotlivé kusy",
+        "price": "razítkovaný pětiblok orientačně kolem 6–20 USD (5 × 1,18–4,10 USD za jednotlivé razítkované kusy Mi. 392 na Delcampe); celky bývají o něco hledanější",
         "sources": [
           {
             "title": "Wikipedie (ru), Třetí výplatní série SSSR",
             "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9_%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D1%85_%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%A1%D0%A1%D0%A1%D0%A0"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Sc 436) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/russia-sc-436-used-1930-1r-telegraph-office-2473623764.html"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Mi. 392) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/telegraph-office-russia-ussr-sowjetunion-1930-used-mi-392-422537672.html"
+          },
+          {
+            "title": "Delcampe, Sowjetunion Mi. 392 A razítkovaná (1,18 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/sowjetunion-mi-392a-o-1098363807.html"
           }
         ]
       },
@@ -6968,11 +7204,23 @@
         "catalog": "Mi. 392",
         "box": [0.031, 0.496, 0.368, 0.743],
         "description": "Razítkovaný šestiblok (2 × 3) s několika kruhovými denními razítky uprostřed. Spodní řada je zasunutá pod pruh zásobníku.",
-        "price": "cena nedohledána; celky jsou hledanější než jednotlivé kusy",
+        "price": "razítkovaný šestiblok orientačně kolem 7–25 USD (6 × 1,18–4,10 USD za jednotlivé razítkované kusy Mi. 392 na Delcampe); celky bývají o něco hledanější",
         "sources": [
           {
             "title": "Wikipedie (ru), Třetí výplatní série SSSR",
             "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9_%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D1%85_%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%A1%D0%A1%D0%A1%D0%A0"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Sc 436) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/russia-sc-436-used-1930-1r-telegraph-office-2473623764.html"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Mi. 392) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/telegraph-office-russia-ussr-sowjetunion-1930-used-mi-392-422537672.html"
+          },
+          {
+            "title": "Delcampe, Sowjetunion Mi. 392 A razítkovaná (1,18 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/sowjetunion-mi-392a-o-1098363807.html"
           }
         ]
       },
@@ -6983,11 +7231,23 @@
         "catalog": "Mi. 392",
         "box": [0.422, 0.594, 0.767, 0.764],
         "description": "Razítkovaný čtyřblok s lehkými kruhovými razítky, horní dvojice velmi dobře zachovalá.",
-        "price": "cena nedohledána; celky jsou hledanější než jednotlivé kusy",
+        "price": "razítkovaný čtyřblok orientačně kolem 5–16 USD (4 × 1,18–4,10 USD za jednotlivé razítkované kusy Mi. 392 na Delcampe); celky bývají o něco hledanější",
         "sources": [
           {
             "title": "Wikipedie (ru), Třetí výplatní série SSSR",
             "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9_%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D1%85_%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%A1%D0%A1%D0%A1%D0%A0"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Sc 436) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/russia-sc-436-used-1930-1r-telegraph-office-2473623764.html"
+          },
+          {
+            "title": "Delcampe, SSSR 1930 1 rubl Telegraf (Mi. 392) razítkovaná",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/telegraph-office-russia-ussr-sowjetunion-1930-used-mi-392-422537672.html"
+          },
+          {
+            "title": "Delcampe, Sowjetunion Mi. 392 A razítkovaná (1,18 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/russia-ussr-1923-1991-ussr/used-stamps/sowjetunion-mi-392a-o-1098363807.html"
           }
         ]
       }
@@ -7002,8 +7262,17 @@
         "year": "1929",
         "box": [0.014, 0.026, 0.136, 0.137],
         "description": "Pamětní nálepka k tisíciletí smrti sv. Václava (929–1929), kníže na koni s praporcem. Nepoštovní vigneta, na stránce jsou 2 kusy.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nepoužitá nálepka kolem 1–2 € (podobné svatováclavské nálepky 1929 nabízeny na Delcampe za 0,99 € a 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe – nálepka CMXXIX–MCMXXIX kníže Václav 1929 (nabídka 0,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/35k386-929-cmxxix-1929-mcmxxix-knize-prince-vaclav-on-horseback-cinderella-label-vignette-czechoslovakia-604221160.html"
+          },
+          {
+            "title": "Delcampe – svatováclavská nálepka 1929 (nabídka 1,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/czechoslovakia-tschechoslowakei-1929-svat-vaclavska-vignette-cinderella-reklamemarke-982647425.html"
+          }
+        ]
       },
       {
         "name": "Svatý Václav, nálepka CMXXIX–MCMXXIX hnědočervená",
@@ -7011,8 +7280,17 @@
         "year": "1929",
         "box": [0.286, 0.029, 0.408, 0.139],
         "description": "Svatováclavská nálepka k jubileu 929–1929 (římsky CMXXIX–MCMXXIX), postava světce v ornamentálním rámu. Nepoštovní vigneta, na stránce jsou 2 kusy.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nepoužitá nálepka kolem 0,99 € (nejspíš stejná nálepka CMXXIX–MCMXXIX KNÍŽE VÁCLAV nabízena na Delcampe), jiná svatováclavská nálepka 1929 1,99 €",
+        "sources": [
+          {
+            "title": "Delcampe – nálepka CMXXIX–MCMXXIX kníže Václav 1929 (nabídka 0,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/35k386-929-cmxxix-1929-mcmxxix-knize-prince-vaclav-on-horseback-cinderella-label-vignette-czechoslovakia-604221160.html"
+          },
+          {
+            "title": "Delcampe – svatováclavská nálepka 1929 (nabídka 1,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/czechoslovakia-tschechoslowakei-1929-svat-vaclavska-vignette-cinderella-reklamemarke-982647425.html"
+          }
+        ]
       },
       {
         "name": "Sv. Cyril a Metoděj, nálepka červená",
@@ -7020,8 +7298,25 @@
         "year": "1930–1960?",
         "box": [0.592, 0.054, 0.73, 0.138],
         "description": "Nálepka \"863 – Slovanští věrozvěstové\" s postavami sv. Cyrila a Metoděje u kříže, dole nápis SV. CYRIL A METODĚJ. Nepoštovní vigneta, datace nejistá.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nálepka orientačně kolem 2 € (podobné čs. nálepky nabízeny na Delcampe za 3–6 €, cyrilometodějské nálepky jihoslovanských spolků za 8–17 USD)",
+        "sources": [
+          {
+            "title": "Delcampe, slovenská náboženská nálepka (vigneta) F. Sasinek",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/religions/christianity/slovak-slovakia-franko-sasinek-catholic-priest-writer-kuk-hungary-czechoslovakia-label-cinderella-vignette-2666314970.html"
+          },
+          {
+            "title": "Delcampe, československá nálepka (vigneta) Chraňte zvěř",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/birds/other-unclassified/protect-our-game-poster-stamp-vignette-czechoslovakia-label-bird-birds-2665447838.html"
+          },
+          {
+            "title": "Delcampe, nálepka Saint Cyril & Methodius, Jugoslávie 1935 (12,90 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/yugoslavia/officials/saint-cyril-methodius-sv-metod-ciril-used-cinderella-label-vignette-1935-yugoslavia-croatia-christianity-religion-2539674638.html"
+          },
+          {
+            "title": "Delcampe, nálepka spolku sv. Cyrila a Metoděje, Istrie kolem 1900 (8,41 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/croatia/istria-istra-saints-cyril-and-methodius-used-cinderella-vignette-label-1900-s-croatia-k-u-k-austria-284932446.html"
+          }
+        ]
       },
       {
         "name": "Sv. Cyril a Metoděj, nálepka modrá",
@@ -7029,8 +7324,25 @@
         "year": "1930–1960?",
         "box": [0.867, 0.0, 0.997, 0.097],
         "description": "Stejná nálepka \"863 – Slovanští věrozvěstové\" v modré barvě, vložená do zásobníku bokem.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nálepka orientačně kolem 2 € (podobné čs. nálepky nabízeny na Delcampe za 3–6 €, cyrilometodějské nálepky jihoslovanských spolků za 8–17 USD)",
+        "sources": [
+          {
+            "title": "Delcampe, slovenská náboženská nálepka (vigneta) F. Sasinek",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/religions/christianity/slovak-slovakia-franko-sasinek-catholic-priest-writer-kuk-hungary-czechoslovakia-label-cinderella-vignette-2666314970.html"
+          },
+          {
+            "title": "Delcampe, československá nálepka (vigneta) Chraňte zvěř",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/birds/other-unclassified/protect-our-game-poster-stamp-vignette-czechoslovakia-label-bird-birds-2665447838.html"
+          },
+          {
+            "title": "Delcampe, nálepka Saint Cyril & Methodius, Jugoslávie 1935 (12,90 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/yugoslavia/officials/saint-cyril-methodius-sv-metod-ciril-used-cinderella-label-vignette-1935-yugoslavia-croatia-christianity-religion-2539674638.html"
+          },
+          {
+            "title": "Delcampe, nálepka spolku sv. Cyrila a Metoděje, Istrie kolem 1900 (8,41 USD)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/croatia/istria-istra-saints-cyril-and-methodius-used-cinderella-vignette-label-1900-s-croatia-k-u-k-austria-284932446.html"
+          }
+        ]
       },
       {
         "name": "Josef Dobrovský, nálepka zelenošedá",
@@ -7038,17 +7350,39 @@
         "year": "1929?",
         "box": [0.059, 0.191, 0.172, 0.292],
         "description": "Portrétní nálepka Josefa Dobrovského v ornamentálním rámu, pravděpodobně k výročí jeho úmrtí (1829). Nepoštovní vigneta, na stránce jsou 2 kusy.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nepoužitá nálepka orientačně kolem 1–2 € (podobné české pamětní nálepky 1929 nabízeny na Delcampe za 0,99–1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe – nálepka CMXXIX–MCMXXIX kníže Václav 1929 (nabídka 0,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/35k386-929-cmxxix-1929-mcmxxix-knize-prince-vaclav-on-horseback-cinderella-label-vignette-czechoslovakia-604221160.html"
+          },
+          {
+            "title": "Delcampe – svatováclavská nálepka 1929 (nabídka 1,99 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/czechoslovakia-tschechoslowakei-1929-svat-vaclavska-vignette-cinderella-reklamemarke-982647425.html"
+          }
+        ]
       },
       {
         "name": "Jan Kollár, nálepka modrozelená",
         "country": "Československo",
         "year": "30. léta 20. stol.?",
         "box": [0.403, 0.191, 0.503, 0.286],
-        "description": "Nepoštovní portrétní nálepka (vigneta) ze série českých osobností; v horním rohu svisle letopočty narození a úmrtí, dole jméno, drobný nápis vydavatele je nečitelný. Série vyšla ve více barvách, pravděpodobně ve 30. letech 20. století.",
-        "price": "cena nedohledána",
-        "sources": []
+        "description": "Nepoštovní portrétní nálepka (vigneta) ze série českých osobností; v horním rohu svisle letopočty narození a úmrtí, dole jméno, pod ním vpravo drobný nápis vydavatele RIJÁČEK (Řijáček) a vlevo letopočet. Série vyšla ve více barvách, pravděpodobně ve 30. letech 20. století.",
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Jan Kollár, nálepka purpurová",
@@ -7056,8 +7390,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.533, 0.19, 0.633, 0.286],
         "description": "Stejný portrét Jana Kollára (1793–1852) v purpurové barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Jan Kollár, nálepka modrá",
@@ -7065,8 +7412,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.662, 0.19, 0.765, 0.289],
         "description": "Stejný portrét Jana Kollára v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Jan Kollár, nálepka hnědá",
@@ -7074,8 +7434,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.8, 0.19, 0.902, 0.292],
         "description": "Stejný portrét Jana Kollára v hnědé barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Havlíček, nálepka modrozelená",
@@ -7083,8 +7456,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.047, 0.346, 0.157, 0.456],
         "description": "Portrétní nálepka Karla Havlíčka Borovského (1821–1856) ze stejné série jako Kollár. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Havlíček, nálepka purpurová",
@@ -7092,8 +7478,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.164, 0.346, 0.271, 0.456],
         "description": "Stejný portrét Karla Havlíčka v purpurové barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Havlíček, nálepka červená",
@@ -7101,8 +7500,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.284, 0.346, 0.397, 0.456],
         "description": "Stejný portrét Karla Havlíčka v červené barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Havlíček, nálepka modrá",
@@ -7110,8 +7522,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.403, 0.344, 0.51, 0.456],
         "description": "Stejný portrét Karla Havlíčka v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Jaromír Erben, nálepka červená",
@@ -7119,8 +7544,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.523, 0.346, 0.63, 0.456],
         "description": "Portrétní nálepka K. J. Erbena (1811–1870) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel Jaromír Erben, nálepka modrá",
@@ -7128,8 +7566,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.637, 0.346, 0.742, 0.456],
         "description": "Stejný portrét K. J. Erbena v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel V. Rais, nálepka červená",
@@ -7137,8 +7588,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.752, 0.346, 0.859, 0.456],
         "description": "Portrétní nálepka Karla Václava Raise (1859–1926) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Karel V. Rais, nálepka karmínová",
@@ -7146,8 +7610,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.866, 0.34, 0.976, 0.449],
         "description": "Stejný portrét K. V. Raise v tmavší karmínové barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Vítězslav Hálek, nálepka hnědá",
@@ -7155,8 +7632,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.001, 0.49, 0.111, 0.599],
         "description": "Portrétní nálepka Vítězslava Hálka (1835–1874) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Vítězslav Hálek, nálepka purpurová",
@@ -7164,8 +7654,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.118, 0.49, 0.228, 0.599],
         "description": "Stejný portrét Vítězslava Hálka v purpurové barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Vítězslav Hálek, nálepka zelená",
@@ -7173,8 +7676,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.257, 0.493, 0.377, 0.6],
         "description": "Stejný portrét Vítězslava Hálka v zelené barvě, vložený šikmo.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Vítězslav Hálek, nálepka modrá",
@@ -7182,8 +7698,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.377, 0.49, 0.492, 0.599],
         "description": "Stejný portrét Vítězslava Hálka v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Otakar Březina, nálepka hnědá",
@@ -7191,8 +7720,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.591, 0.49, 0.696, 0.599],
         "description": "Portrétní nálepka básníka Otakara Březiny (1868–1929) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Otakar Březina, nálepka purpurová",
@@ -7200,8 +7742,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.713, 0.49, 0.818, 0.599],
         "description": "Stejný portrét Otakara Březiny v purpurové barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Otakar Březina, nálepka modrá",
@@ -7209,8 +7764,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.85, 0.49, 0.955, 0.599],
         "description": "Stejný portrét Otakara Březiny v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Julius Zeyer, nálepka purpurová",
@@ -7218,8 +7786,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.016, 0.651, 0.126, 0.753],
         "description": "Portrétní nálepka Julia Zeyera (1841–1901) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Julius Zeyer, nálepka hnědošedá",
@@ -7227,8 +7808,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.138, 0.651, 0.248, 0.753],
         "description": "Stejný portrét Julia Zeyera v hnědošedé barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Julius Zeyer, nálepka modrá",
@@ -7236,8 +7830,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.255, 0.651, 0.365, 0.753],
         "description": "Stejný portrét Julia Zeyera v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Josef Suk, nálepka modrá",
@@ -7245,8 +7852,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.54, 0.653, 0.655, 0.753],
         "description": "Portrétní nálepka skladatele Josefa Suka (1874–1935) ze stejné série, vložená vzhůru nohama. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Jan Ev. Purkyně, nálepka modrá",
@@ -7254,8 +7874,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.718, 0.651, 0.828, 0.753],
         "description": "Portrétní nálepka Jana Evangelisty Purkyně (1787–1869) ze stejné série. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Jan Ev. Purkyně, nálepka červená",
@@ -7263,8 +7896,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.84, 0.651, 0.95, 0.753],
         "description": "Stejný portrét J. E. Purkyně v červené barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Josef Suk, nálepka červená",
@@ -7272,8 +7918,21 @@
         "year": "30. léta 20. stol.?",
         "box": [0.663, 0.82, 0.81, 0.911],
         "description": "Stejný portrét Josefa Suka v červené barvě, vložený bokem.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Jaroslav Vrchlický 1931 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/jaroslav-vrchlicky-czech-poet-writer-1931-czechoslovakia-label-cinderella-vignette-used-568341915.html"
+          },
+          {
+            "title": "Delcampe, nálepka Josef Kajetán Tyl 1933 (Řijáček) – nabídka 2,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/famous-people/writers/josef-kajetan-tyl-writer-1933-czechoslovakia-czechia-label-cinderella-vignette-used-1385098021.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       }
     ]
   },
@@ -7286,8 +7945,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.047, 0.05, 0.159, 0.146],
         "description": "Nepoštovní vlastenecká nálepka (vigneta) s portrétem generála M. R. Štefánika v uniformě, v ornamentálním rámu; z 20.–30. let 20. století. Na stránce jsou 2 kusy (třetí zleva v mírně světlejším odstínu).",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 0,10–1 € (Delcampe: tatáž Řijáčkova nálepka M. R. Štefánik v aukci od 0,08 €, hnědá spolu s Jiráskem za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka M. R. Štefánik (Řijáček) – aukce od 0,08 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-milan-rastislav-stefanik-2121382584.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "M. R. Štefánik, nálepka hnědá",
@@ -7295,8 +7963,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.157, 0.05, 0.263, 0.146],
         "description": "Stejná štefánikovská nálepka v hnědé barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 1 € (Delcampe: tatáž hnědá Řijáčkova nálepka M. R. Štefánik spolu s Jiráskem za 1,99 €, zelená v aukci od 0,08 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          },
+          {
+            "title": "Delcampe, nálepka M. R. Štefánik (Řijáček) – aukce od 0,08 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-milan-rastislav-stefanik-2121382584.html"
+          }
+        ]
       },
       {
         "name": "M. R. Štefánik, nálepka modrá",
@@ -7304,8 +7981,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.391, 0.054, 0.501, 0.149],
         "description": "Stejná štefánikovská nálepka v modré barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 0,10–1 € (Delcampe: tatáž Řijáčkova nálepka M. R. Štefánik v aukci od 0,08 €, hnědá spolu s Jiráskem za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka M. R. Štefánik (Řijáček) – aukce od 0,08 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-milan-rastislav-stefanik-2121382584.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "M. R. Štefánik, nálepka červenohnědá s vavřínovým rámem",
@@ -7313,17 +7999,35 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.514, 0.043, 0.64, 0.139],
         "description": "Jiný typ štefánikovské nálepky: portrét ve vavřínovém rámu, nápis M. R. ŠTEFÁNIK. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 0,15–1 € (Delcampe: Řijáčkova nálepka Pluk. Švec 1929 ve vavřínovém rámu v aukci od 0,14 €; dvojice Štefánik + Jirásek téhož vydavatele za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Pluk. Švec 1929 (Řijáček) – aukce od 0,14 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-josef-svec-2121384951.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Plukovník Švec, nálepka zelená",
         "country": "Československo",
-        "year": "20.–30. léta 20. stol.?",
+        "year": "1929",
         "box": [0.733, 0.056, 0.848, 0.149],
-        "description": "Nálepka s portrétem plukovníka Josefa Jiřího Švece, velitele čs. legionářského pluku v Rusku, ve stejném rámu jako štefánikovské nálepky. Nepoštovní vigneta.",
-        "price": "cena nedohledána",
-        "sources": []
+        "description": "Nálepka s portrétem plukovníka Josefa Jiřího Švece, velitele čs. legionářského pluku v Rusku, ve vavřínovém rámu jako štefánikovská nálepka s vavřínem; dole letopočet 1929 a vydavatel RIJÁČEK (Řijáček). Nepoštovní vigneta.",
+        "price": "podobná nálepka nabízena kolem 0,15–1 € (Delcampe: Řijáčkova nálepka Pluk. Švec 1929 ve vavřínovém rámu v aukci od 0,14 €; dvojice Štefánik + Jirásek téhož vydavatele za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Pluk. Švec 1929 (Řijáček) – aukce od 0,14 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-josef-svec-2121384951.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Plukovník Švec, nálepka hnědá",
@@ -7331,8 +8035,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.863, 0.051, 0.973, 0.146],
         "description": "Stejná nálepka s portrétem plukovníka Švece v hnědé barvě.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 0,15–1 € (Delcampe: Řijáčkova nálepka Pluk. Švec 1929 ve vavřínovém rámu v aukci od 0,14 €; dvojice Štefánik + Jirásek téhož vydavatele za 1,99 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Pluk. Švec 1929 (Řijáček) – aukce od 0,14 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czechoslovakia/other-unclassified/errinophilie-vignette-tchecoslovaquie-josef-svec-2121384951.html"
+          },
+          {
+            "title": "Delcampe, nálepky M. R. Štefánik (hnědá) a A. Jirásek (Řijáček) – nabídka 1,99 € za oba kusy",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/czech-republic/2010-2019/other-unclassified/1919-czech-republic-poster-stamps-cinderella-stefanik-war-minister-and-jirasek-historian-1473210206.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Řeckého monopolu, jelen",
@@ -7340,8 +8053,13 @@
         "year": "1950–1960?",
         "box": [0.032, 0.189, 0.251, 0.293],
         "description": "Nálepka ze zápalkové krabičky řeckého státního monopolu (ΠΥΡΕΙΑ ΕΛΛΗΝΙΚΟΥ ΜΟΝΟΠΩΛΙΟΥ) s ornamentálním jelenem. Nejde o poštovní známku.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "kolem 0,54–0,88 USD (podobné nálepky řeckého zápalkového monopolu, nabídky na Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepky řeckého zápalkového monopolu (nabídky)",
+            "url": "https://www.delcampe.net/en_GB/collectables/search?term=greece+matchbox+label+monopoly"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka The Three Trees",
@@ -7349,8 +8067,13 @@
         "year": "1930–1960?",
         "box": [0.247, 0.187, 0.487, 0.296],
         "description": "Exportní zápalková nálepka \"The Three Trees – Impregnated Safety Matches\", Made in Czechoslovakia, Solo Match Works. Nejde o poštovní známku.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "stejná nálepka nabízena za 1,95 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka Three Trees – Made in Czechoslovakia",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/three-trees-vintage-matchbox-label-made-in-czechoslovakia-2161233195.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Fiat Lux",
@@ -7358,8 +8081,21 @@
         "year": "1930–1960?",
         "box": [0.491, 0.183, 0.734, 0.293],
         "description": "Exportní zápalková nálepka Solo \"Fiat Lux\" s lucernou, Made in Czechoslovakia.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobné exportní nálepky Solo nabízeny za 0,31–0,49 € (Delcampe); starší vídeňská Fiat Lux Solo nabízena jako vzácná za 10,29 €",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka The Pistol – Solo Match Works",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/matchbox-label-the-pistol-solo-match-works-safety-match-made-in-czechoslowakia-2193614397.html"
+          },
+          {
+            "title": "Delcampe, nálepka The Key – Solo Match Works (104K1354)",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/104k1354-the-key-safety-match-solo-match-works-boite-d-allumette-matchbox-label-czechoslovakia-1322600389.html"
+          },
+          {
+            "title": "Delcampe, nálepka Fiat Lux Solo Vienna",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/extra-rare-vintage-phillumeny-matchbox-label-fiat-lux-solo-vienna-5-x-3-5-cm-1862346873.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Scotch Heather",
@@ -7367,8 +8103,13 @@
         "year": "1930–1960?",
         "box": [0.726, 0.163, 0.884, 0.296],
         "description": "Exportní zápalková nálepka \"Scotch Heather – Safety Matches\" s vřesem, pravděpodobně Solo pro britský trh.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "kolem 0,50 € za kus (2 různé nálepky Scotch Heather nabízeny za 1,00 €, Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, 2 nálepky Scotch Heather – export Solo",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-2-diff-etiquettes-de-boite-d-allumettes-export-for-scotch-heather-1735281475.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka The Key",
@@ -7376,8 +8117,13 @@
         "year": "1930–1960?",
         "box": [0.011, 0.334, 0.248, 0.451],
         "description": "Exportní zápalková nálepka Solo Match Works \"The Key – Safety Match\" s klíčem a arabským nápisem pro trhy Blízkého východu. Na stránce jsou 2 kusy.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "stejná nálepka nabízena za 0,49 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka The Key – Solo Match Works (104K1354)",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/104k1354-the-key-safety-match-solo-match-works-boite-d-allumette-matchbox-label-czechoslovakia-1322600389.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka The Pistol",
@@ -7385,8 +8131,13 @@
         "year": "1930–1960?",
         "box": [0.252, 0.335, 0.474, 0.449],
         "description": "Exportní zápalková nálepka Solo Match Works \"The Pistol – Safety Match\", Made in Czechoslovakia.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "stejná nálepka nabízena za 0,31 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka The Pistol – Solo Match Works",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/matchbox-label-the-pistol-solo-match-works-safety-match-made-in-czechoslowakia-2193614397.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka The Scissors",
@@ -7394,8 +8145,13 @@
         "year": "1930–1960?",
         "box": [0.691, 0.344, 0.918, 0.449],
         "description": "Exportní zápalková nálepka Solo Works \"The Scissors – Safety Match\" s nůžkami.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "stejná nálepka nabízena za 0,49 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka The Scissors – Solo (104K1367)",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/104k1367-the-scissors-safety-match-boite-d-allumette-matchbox-label-solo-czechoslovakia-1322600515.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Tatranky, šály, polárky",
@@ -7403,8 +8159,17 @@
         "year": "1950–1960?",
         "box": [0.011, 0.476, 0.223, 0.585],
         "description": "Reklamní zápalková nálepka \"Prodejny státního obchodu\" (ponožky, šály, rukavice).",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobné zápalkové nálepky z 50. let nabízeny kolem 0,65–1,90 € za kus (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, zápalková nálepka Textilana 1956",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-1956-matchbox-label-textilana-liberec-textile-industry-industrie-textile-textilindustrie-insurance-2382825165.html"
+          },
+          {
+            "title": "Delcampe, 2 zápalkové nálepky Chraňte lesy",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/chrante-lesy-pred-pozary-protect-the-forests-from-fires-fire-prevention-protection-czechoslovakian-matchbox-labels-2120054640.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Pyramide",
@@ -7412,8 +8177,17 @@
         "year": "1930–1960?",
         "box": [0.235, 0.483, 0.452, 0.599],
         "description": "Exportní zápalková nálepka \"Pyramide\" (Swedish style lucifers, for made …) s pyramidou.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "kolem 1 € za kus (dvojice nálepek Pyramide z čs. exportu do Nizozemska vyvolávána za 1,95 €, jednotlivá za 2,90 €, Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, 2 nálepky Pyramide Veiligheids Lucifers – čs. export do Nizozemska",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-1945-72-export-netherlands-boites-d-allumettes-etiquettes-pyramide-veiligheits-lucifers-cat-nr-1515a-1515-407454510.html"
+          },
+          {
+            "title": "Delcampe, nálepka Pyramide Veiligheids-Lucifers / For. Made",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/etiquette-de-boite-d-allumettes-pyramide-veiligheids-lucifers-for-made-2391305997.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Test Match",
@@ -7421,8 +8195,17 @@
         "year": "1930–1960?",
         "box": [0.499, 0.49, 0.731, 0.599],
         "description": "Exportní zápalková nálepka \"Test Match – Safety Matches\", Foreign made, s kriketovým/sportovním motivem stadionu.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobné čs. exportní nálepky Solo nabízeny kolem 0,50 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, 2 nálepky Scotch Heather – export Solo",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-2-diff-etiquettes-de-boite-d-allumettes-export-for-scotch-heather-1735281475.html"
+          },
+          {
+            "title": "Delcampe, nálepka The Key – Solo Match Works (104K1354)",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/104k1354-the-key-safety-match-solo-match-works-boite-d-allumette-matchbox-label-czechoslovakia-1322600389.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka 22. mezinárodní veletrh v Soluni",
@@ -7430,8 +8213,13 @@
         "year": "1957",
         "box": [0.749, 0.493, 0.96, 0.585],
         "description": "Nálepka řeckého zápalkového monopolu k 22. mezinárodnímu veletrhu v Soluni (22α Διεθνής Έκθεσις Θεσσαλονίκης) s vlajkami a řeckou vlajkou.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "kolem 0,54–2,19 USD (podobné nálepky řeckého monopolu; větší nálepka k 22. veletrhu v Soluni nabízena za 2,19 USD, Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepky řeckého zápalkového monopolu (nabídky)",
+            "url": "https://www.delcampe.net/en_GB/collectables/search?term=greece+matchbox+label+monopoly"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Chraňte lesy",
@@ -7439,8 +8227,17 @@
         "year": "1950–1960?",
         "box": [0.0, 0.604, 0.152, 0.735],
         "description": "Osvětová zápalková nálepka \"Chraňte lesy před požárem\" se stromem a hořící zápalkou.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná nálepka nabízena kolem 0,65–1,90 € za kus (Delcampe: 2 nálepky Chraňte lesy před požáry za 1,27 €, lesnická z r. 1956 za 1,90 €)",
+        "sources": [
+          {
+            "title": "Delcampe, 2 zápalkové nálepky Chraňte lesy",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/chrante-lesy-pred-pozary-protect-the-forests-from-fires-fire-prevention-protection-czechoslovakian-matchbox-labels-2120054640.html"
+          },
+          {
+            "title": "Delcampe, zápalková nálepka lesnictví 1956",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-1956-matchbox-label-forestry-protect-forests-foresterie-proteger-les-forets-forstwirtschaft-walder-2382747738.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Med z lesů pracujícím",
@@ -7448,8 +8245,17 @@
         "year": "1950–1960?",
         "box": [0.0, 0.733, 0.149, 0.889],
         "description": "Reklamní zápalková nálepka Solo Sušice \"Med z lesů pracujícím\" se včelami.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobné zápalkové nálepky z 50. let nabízeny kolem 0,65–2,90 € za kus (Delcampe: 2 nálepky Chraňte lesy za 1,27 €, včelařská z r. 1956 za 2,90 €)",
+        "sources": [
+          {
+            "title": "Delcampe, zápalková nálepka včelařství 1956",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-1956-matchbox-label-beekeeping-bee-honey-bienenzucht-biene-honig-apiculture-miel-d-abeille-2382743442.html"
+          },
+          {
+            "title": "Delcampe, 2 zápalkové nálepky Chraňte lesy",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/chrante-lesy-pred-pozary-protect-the-forests-from-fires-fire-prevention-protection-czechoslovakian-matchbox-labels-2120054640.html"
+          }
+        ]
       },
       {
         "name": "Zápalková nálepka Svetry a pulovery",
@@ -7457,8 +8263,17 @@
         "year": "1950–1960?",
         "box": [0.143, 0.744, 0.309, 0.906],
         "description": "Reklamní zápalková nálepka \"Svetry a pulovery v bohatém výběru – Dámské a pánské pletené, 70 % nebo 100 % vlny – Prodejny státního obchodu\".",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobné zápalkové nálepky z 50. let nabízeny kolem 0,65–1,90 € za kus (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, zápalková nálepka Textilana 1956",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/czechoslovakia-1956-matchbox-label-textilana-liberec-textile-industry-industrie-textile-textilindustrie-insurance-2382825165.html"
+          },
+          {
+            "title": "Delcampe, 2 zápalkové nálepky Chraňte lesy",
+            "url": "https://www.delcampe.net/en_GB/collectables/tobacco-related/matchbox-labels/chrante-lesy-pred-pozary-protect-the-forests-from-fires-fire-prevention-protection-czechoslovakian-matchbox-labels-2120054640.html"
+          }
+        ]
       }
     ]
   },
@@ -7472,7 +8287,7 @@
         "catalog": "Mi. 216",
         "box": [0.263, 0.07, 0.377, 0.163],
         "description": "Novinová známka (Zeitungsmarke) s hlavou Merkura podle návrhu Rudolfa Junka, nezoubkovaná, nápis KAISERLICH KÖNIGLICHE ÖSTERREICHISCHE POST. Kus je vložený vzhůru nohama a nese část razítka.",
-        "price": "cena nedohledána, běžná známka (ANK oceňuje razítkované kusy série v řádu jednotek eur)",
+        "price": "razítkovaná kolem 1,64 USD, nepoužitá 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "briefmarken-forum.com, Die Zeitungsmarken Ausgabe 1916",
@@ -7481,6 +8296,10 @@
           {
             "title": "Goldhahn, Österreich Nr. 212–216 Merkurkopf Zeitungsmarken 1916",
             "url": "https://www.goldhahn.de/Ungestempelte-Ausgaben-bis-1937"
+          },
+          {
+            "title": "StampWorld, Rakousko 1916 – novinové známky s hlavou Merkura",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0226/"
           }
         ]
       },
@@ -7490,7 +8309,7 @@
         "year": "1908",
         "box": [0.445, 0.057, 0.598, 0.158],
         "description": "Vysoká hodnota jubilejní série k 60. výročí vlády Františka Josefa I. (císař na koni), tisk na nenatíraném papíru. Kus je vložený bokem, s kruhovým denním razítkem.",
-        "price": "cena nedohledána, běžná razítkovaná známka",
+        "price": "razítkovaná kolem 0,27 USD (StampWorld)",
         "sources": [
           {
             "title": "Austrian Stamps (Tony Clayton), 1908 issues",
@@ -7499,6 +8318,10 @@
           {
             "title": "eBay, 1908 Austria 60 Heller Franz Joseph Jubilee",
             "url": "https://www.ebay.com/itm/377546992169"
+          },
+          {
+            "title": "StampWorld, Rakousko 1908 – 60 let vlády Františka Josefa I.",
+            "url": "https://www.stampworld.com/en/stamps/Austria/Postage-stamps/g0150/"
           }
         ]
       },
@@ -7527,8 +8350,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.114, 0.197, 0.366, 0.356],
         "description": "Nepoštovní propagační nálepka (vigneta) s nápisem SLOVENSKO a fotografií zříceniny Bratislavského hradu, šedomodrý tisk v ornamentálním rámu.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nálepka orientačně kolem 2–4 € (podobné meziválečné nálepky bratislavského veletrhu s hradem nabízeny na Delcampe za 3,99–5 €)",
+        "sources": [
+          {
+            "title": "Delcampe, nálepka bratislavského veletrhu kolem 1930 – nabídka 5 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/slovakia/other-unclassified/vignette-circa-1930-slovaquie-bratislava-foire-d-orient-n-2612703998.html"
+          },
+          {
+            "title": "Delcampe, nálepka bratislavského veletrhu s hradem – aukce od 3,99 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/architecture/castles/sailing-ship-danube-czechoslovakia-bratislava-castle-fortress-fair-cinderella-label-vignette-orient-crescent-746106878.html"
+          }
+        ]
       },
       {
         "name": "60 let čsl. sociální demokracie, nálepka",
@@ -7536,8 +8368,13 @@
         "year": "1938",
         "box": [0.396, 0.209, 0.618, 0.339],
         "description": "Nepoštovní příležitostná nálepka k 60. výročí československé sociální demokracie, sjezd v Praze 4.–6. VI. 1938, s budovou a mostem.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "podobná propagační nálepka z roku 1938 nabízena kolem 2,50 € (Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe, propagační zálepka X. všesokolský slet 1938",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/1938-csr-propagacni-zalepka-x-vsesokolsky-slet-v-praze-guerre-erinnophilie-vignette-stamp-timbre-sticker-bollo-vineta-2230109293.html"
+          }
+        ]
       },
       {
         "name": "X. všesokolský slet v Praze 1938, nálepka",
@@ -7545,8 +8382,17 @@
         "year": "1938",
         "box": [0.617, 0.151, 0.774, 0.339],
         "description": "Sletová nálepka (vigneta) k X. všesokolskému sletu v Praze 1938, červený tisk se cvičenci. Přes nálepku prošlo kruhové denní razítko s vlnovkou.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "razítkovaná nálepka kolem 2,50 € (podobné sletové nálepky 1938 nabízeny na Delcampe za 2,50–7,79 €)",
+        "sources": [
+          {
+            "title": "Delcampe, propagační zálepka X. všesokolský slet 1938",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/cinderellas/1938-csr-propagacni-zalepka-x-vsesokolsky-slet-v-praze-guerre-erinnophilie-vignette-stamp-timbre-sticker-bollo-vineta-2230109293.html"
+          },
+          {
+            "title": "Delcampe, nálepka X. všesokolský slet 1938",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/organizations-scouting/used-stamps/1938-czechoslovakia-10-x-vsesokolsky-slet-sokol-slet-scouts-scout-praha-prague-label-cinderella-vignette-1926-1734590938.html"
+          }
+        ]
       },
       {
         "name": "VIII. slet všesokolský v Praze 1926, nálepka 10",
@@ -7554,8 +8400,13 @@
         "year": "1926",
         "box": [0.76, 0.187, 0.98, 0.322],
         "description": "Sletová nálepka ČOS s Tyršovým domem a hodnotou 10, nepoštovní (podpůrná). Razítko BRNO 13. VI. 26.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "razítkovaná nálepka kolem 1,50 € (podobná sletová nálepka 1926 nabízena na Delcampe)",
+        "sources": [
+          {
+            "title": "Delcampe – sletová nálepka VIII. slet všesokolský v Praze 1926 (nabídka 1,50 €)",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/fantasy-labels/czechoslovakia-vii-slet-vsesokolsky-praze-1926-cinderella-vignet-werbemarke-propaganda-1956572366.html"
+          }
+        ]
       },
       {
         "name": "Olmütz, nálepka Bund der Deutschen Nordmährens",
@@ -7563,8 +8414,17 @@
         "year": "20.–30. léta 20. stol.?",
         "box": [0.069, 0.429, 0.24, 0.551],
         "description": "Spolková nálepka německého spolku Bund der Deutschen Nordmährens s pohledem na Olomouc (Olmütz) a rytířem s černo-červeno-zlatým praporem. Přes obraz rukopisný nápis inkoustem.",
-        "price": "cena nedohledána",
-        "sources": []
+        "price": "nálepka s rukopisným nápisem kolem 2,50–4,54 € (Delcampe: tatáž nálepka Olmütz s rukopisným přeškrtnutím za 4,54 €, jiná nálepka spolku za 2,50 €)",
+        "sources": [
+          {
+            "title": "Delcampe, Spendemarke Bund der Deutschen Nordmährens Olmütz – nabídka 4,54 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/germany/other-unclassified/deutschland-germany-bund-d-deutschen-nordmahrens-vignette-spendemarke-olmutz-1746937711.html"
+          },
+          {
+            "title": "Delcampe, Spendenmarke Bund der Deutschen Nordmährens (Niederwald-Denkmal) – nabídka 2,50 €",
+            "url": "https://www.delcampe.net/en_GB/collectables/stamps/fantasy-labels/osterreich-bund-der-deutschen-nordmahrens-spendenmarke-cinderella-vignet-werbemarke-propaganda-2238908053.html"
+          }
+        ]
       },
       {
         "name": "Luftfeldpost, letadlo Ju 52, čtyřblok",
@@ -7573,7 +8433,7 @@
         "catalog": "Mi. 1 A",
         "box": [0.224, 0.71, 0.505, 0.922],
         "description": "Povolovací známka polní letecké pošty Wehrmachtu (Zulassungsmarke für Luftfeldpostbriefe) s dopravním letadlem Junkers Ju 52, nápis DEUTSCHES REICH, zoubkovaná. Nepoužitý čtyřblok, spodní dvojice je zasunutá pod pruh zásobníku.",
-        "price": "nepoužitá kolem 0,40–0,80 € za kus, čtyřblok v řádu jednotek eur",
+        "price": "nepoužitý čtyřblok kolem 3,28 USD (4 × 0,82 USD postfrišně, StampWorld)",
         "sources": [
           {
             "title": "Primus Münzen, Luftfeldpost 1942 Michel-Nr. 1 A postfrisch",
@@ -7582,6 +8442,10 @@
           {
             "title": "peters-sammelshop, Feldpostmarken",
             "url": "https://www.peters-sammelshop.de/briefmarken/deutschland/feldpostmarken/"
+          },
+          {
+            "title": "StampWorld, Německá říše – polní pošta 1942–1943, Luftfeldpost",
+            "url": "https://www.stampworld.com/en/stamps/German-Empire/Feldpost/g0001/"
           }
         ]
       }
