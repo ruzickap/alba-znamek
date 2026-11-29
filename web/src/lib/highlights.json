@@ -153,19 +153,6 @@
     "price": "razítkovaná, poškozená (natržený horní okraj, zašpiněný papír) orientačně kolem 20 €; pěkné kusy nabízeny za 80–110 USD (Delcampe) a 99 € (obchodník Primus, Michel 320 €), katalog StampWorld 328 USD"
   },
   {
-    "album": "cerne-album-setrizene",
-    "page": 36,
-    "file": "20261121-110143.avif",
-    "name": "Centrální telegraf v Moskvě, 1 rubl tmavě modrá, pětiblok",
-    "country": "SSSR",
-    "year": "1930–1932",
-    "catalog": "Mi. 392",
-    "box": [0.568, 0.364, 0.928, 0.596],
-    "value": "kolem 140–460 Kč",
-    "why": "Pětiblok známky 1 rubl Ústřední telegraf; cena podle nabídek jednotlivých razítkovaných kusů.",
-    "price": "razítkovaný pětiblok orientačně kolem 6–20 USD (5 × 1,18–4,10 USD za jednotlivé razítkované kusy Mi. 392 na Delcampe); celky bývají o něco hledanější"
-  },
-  {
     "album": "cervene-album-postovnich-znamek-setrizene",
     "page": 33,
     "file": "20261121-101239.avif",
@@ -176,19 +163,6 @@
     "value": "kolem 400 Kč",
     "why": "Dobročinná známka Nordkapp s razítkem z pošty na Nordkappu.",
     "price": "razítkovaná kolem 200 NOK (nabídky na Delcampe 7–46 USD), katalog Skanfil 450 NOK, StampWorld 32,84 USD"
-  },
-  {
-    "album": "cerne-album-setrizene",
-    "page": 36,
-    "file": "20261121-110143.avif",
-    "name": "Centrální telegraf v Moskvě, 1 rubl tmavě modrá, čtyřblok",
-    "country": "SSSR",
-    "year": "1930–1932",
-    "catalog": "Mi. 392",
-    "box": [0.422, 0.594, 0.767, 0.764],
-    "value": "kolem 120–370 Kč",
-    "why": "Čtyřblok známky 1 rubl Ústřední telegraf s lehkými razítky; cena podle nabídek jednotlivých kusů.",
-    "price": "razítkovaný čtyřblok orientačně kolem 5–16 USD (4 × 1,18–4,10 USD za jednotlivé razítkované kusy Mi. 392 na Delcampe); celky bývají o něco hledanější"
   },
   {
     "album": "fialove-album",
@@ -463,19 +437,6 @@
     "price": "nepoužitá 40–100 Kč podle lepu (Infofila/Pofis: s nálepkou 40 Kč, bez nálepky 100 Kč), razítkovaná 30 Kč"
   },
   {
-    "album": "cerne-album-setrizene",
-    "page": 36,
-    "file": "20261121-110143.avif",
-    "name": "Centrální telegraf v Moskvě, 1 rubl tmavě modrá",
-    "country": "SSSR",
-    "year": "1930–1932",
-    "catalog": "Mi. 392",
-    "box": [0.03, 0.05, 0.2, 0.135],
-    "value": "kolem 66–94 Kč",
-    "why": "Nejvyšší hodnota sovětské výplatní série; katalog StampWorld uvádí 55 USD, běžné typy se ale nabízejí jen kolem 3 € a tento kus má rukopisné znehodnocení.",
-    "price": "razítkovaná kolem 2,64–3,75 € (nabídky na Delcampe, běžné typy), průsvitka \"čtverce\" Mi. 392 A Z 10,19 €; StampWorld uvádí 54,72 USD; tento kus s rukopisným znehodnocením méně"
-  },
-  {
     "album": "cerne-male-album",
     "page": 1,
     "file": "20261121-111939.avif",
@@ -587,6 +548,42 @@
     "box": [0.523, 0.346, 0.63, 0.456],
     "value": "kolem 25–75 Kč",
     "why": "Portrétní nálepka K. J. Erbena ze série vydavatele Řijáčka.",
+    "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)"
+  },
+  {
+    "album": "cerne-album-setrizene",
+    "page": 37,
+    "file": "20261121-110158.avif",
+    "name": "Karel V. Rais, nálepka červená",
+    "country": "Československo",
+    "year": "30. léta 20. stol.?",
+    "box": [0.752, 0.346, 0.859, 0.456],
+    "value": "kolem 25–75 Kč",
+    "why": "Portrétní nálepka K. V. Raise ze série vydavatele Řijáčka.",
+    "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)"
+  },
+  {
+    "album": "cerne-album-setrizene",
+    "page": 37,
+    "file": "20261121-110158.avif",
+    "name": "Vítězslav Hálek, nálepka hnědá",
+    "country": "Československo",
+    "year": "30. léta 20. stol.?",
+    "box": [0.001, 0.49, 0.111, 0.599],
+    "value": "kolem 25–75 Kč",
+    "why": "Portrétní nálepka Vítězslava Hálka ze série vydavatele Řijáčka.",
+    "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)"
+  },
+  {
+    "album": "cerne-album-setrizene",
+    "page": 37,
+    "file": "20261121-110158.avif",
+    "name": "Otakar Březina, nálepka hnědá",
+    "country": "Československo",
+    "year": "30. léta 20. stol.?",
+    "box": [0.591, 0.49, 0.696, 0.599],
+    "value": "kolem 25–75 Kč",
+    "why": "Portrétní nálepka Otakara Březiny ze série vydavatele Řijáčka.",
     "price": "podobná nálepka nabízena kolem 1–3 € (Delcampe: Řijáčkovy portrétní nálepky téže série – Vrchlický, Tyl – po 2,99 €; dvě starší Řijáčkovy nálepky za 1,99 €)"
   },
   {
