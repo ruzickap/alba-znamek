@@ -1,5 +1,5 @@
 [tools]
-bun = "1.4.5"
+bun = "1.5.0"
 git-lfs = "3.8.1"
 
 # ── Photos (AVIF: full and display sizes in Git LFS, thumbs and highlights in git) ─
