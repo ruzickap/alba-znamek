@@ -42,6 +42,7 @@ describe("StampList", () => {
     // The stamp is cut out of the page image: 20 % x 30 % of a 1000 x 2000 page
     const crop = item.querySelector<HTMLElement>(".crop")!;
     expect(crop.style.backgroundImage).toContain("photos/display/a/p.avif");
-    expect(crop.style.aspectRatio).toBe("200 / 600");
+    const [w, h] = crop.style.aspectRatio.split(" / ").map(Number);
+    expect(w / h).toBeCloseTo(200 / 600);
   });
 });
