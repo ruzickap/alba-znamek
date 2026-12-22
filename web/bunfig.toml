@@ -1,3 +1,7 @@
 # Run the package.json scripts (vite, vitest, svelte-check) with the Bun runtime, not Node.js
 [run]
 bun = true
+
+# Public npm registry - a user-level ~/.npmrc registry would leak its URLs into bun.lock
+[install]
+registry = "https://registry.npmjs.org/"
