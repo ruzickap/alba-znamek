@@ -43,6 +43,7 @@ describe("StampList", () => {
     const crop = item.querySelector<HTMLElement>(".crop")!;
     expect(crop.style.backgroundImage).toContain("photos/display/a/p.avif");
     const [w, h] = crop.style.aspectRatio.split(" / ").map(Number);
-    expect(w / h).toBeCloseTo(200 / 600);
+    expect(w).toBeCloseTo(200);
+    expect(h).toBeCloseTo(600);
   });
 });
